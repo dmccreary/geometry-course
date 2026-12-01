@@ -1,9 +1,9 @@
 ---
 title: Reflections Over Different Lines
 description: Interactive diagram showing reflections over x-axis, y-axis, and y=x line.
-image: /sims/reflection-lines/reflection-lines.png
-og:image: /sims/reflection-lines/reflection-lines.png
-twitter:image: /sims/reflection-lines/reflection-lines.png
+image: sims/reflection-lines/reflection-lines.png
+og:image: sims/reflection-lines/reflection-lines.png
+twitter:image: sims/reflection-lines/reflection-lines.png
 social:
    cards: false
 quality_score: 85

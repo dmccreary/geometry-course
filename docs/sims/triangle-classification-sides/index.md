@@ -1,9 +1,9 @@
 ---
 title: Triangle Classification by Sides
 description: Interactive diagram showing three types of triangles classified by side lengths - scalene, isosceles, and equilateral.
-image: /sims/triangle-classification-sides/triangle-classification-sides.png
-og:image: /sims/triangle-classification-sides/triangle-classification-sides.png
-twitter:image: /sims/triangle-classification-sides/triangle-classification-sides.png
+image: sims/triangle-classification-sides/triangle-classification-sides.png
+og:image: sims/triangle-classification-sides/triangle-classification-sides.png
+twitter:image: sims/triangle-classification-sides/triangle-classification-sides.png
 social:
    cards: false
 quality_score: 85

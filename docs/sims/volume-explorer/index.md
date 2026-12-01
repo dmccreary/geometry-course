@@ -1,9 +1,9 @@
 ---
 title: Volume Explorer
 description: Compare the volumes of two solids that share one width and one height, and discover the one-third relationship between pyramids and prisms and between cones and cylinders.
-image: /sims/volume-explorer/volume-explorer.png
-og:image: /sims/volume-explorer/volume-explorer.png
-twitter:image: /sims/volume-explorer/volume-explorer.png
+image: sims/volume-explorer/volume-explorer.png
+og:image: sims/volume-explorer/volume-explorer.png
+twitter:image: sims/volume-explorer/volume-explorer.png
 social:
    cards: false
 quality_score: 0

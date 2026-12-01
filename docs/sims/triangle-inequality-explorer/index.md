@@ -1,9 +1,9 @@
 ---
 title: Triangle Inequality Explorer
 description: Interactive tool to test which combinations of side lengths can form a valid triangle.
-image: /sims/triangle-inequality-explorer/triangle-inequality-explorer.png
-og:image: /sims/triangle-inequality-explorer/triangle-inequality-explorer.png
-twitter:image: /sims/triangle-inequality-explorer/triangle-inequality-explorer.png
+image: sims/triangle-inequality-explorer/triangle-inequality-explorer.png
+og:image: sims/triangle-inequality-explorer/triangle-inequality-explorer.png
+twitter:image: sims/triangle-inequality-explorer/triangle-inequality-explorer.png
 social:
    cards: false
 quality_score: 90

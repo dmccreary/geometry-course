@@ -1,9 +1,9 @@
 ---
 title: Adjacent vs Non-Adjacent Angles
 description: Three-panel comparison showing what makes angles adjacent - common vertex AND common side required.
-image: /sims/adjacent-angles-comparison/adjacent-angles-comparison.png
-og:image: /sims/adjacent-angles-comparison/adjacent-angles-comparison.png
-twitter:image: /sims/adjacent-angles-comparison/adjacent-angles-comparison.png
+image: sims/adjacent-angles-comparison/adjacent-angles-comparison.png
+og:image: sims/adjacent-angles-comparison/adjacent-angles-comparison.png
+twitter:image: sims/adjacent-angles-comparison/adjacent-angles-comparison.png
 social:
    cards: false
 quality_score: 85

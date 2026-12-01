@@ -1,9 +1,9 @@
 ---
 title: Optimization Challenge - Maximum Volume Box
 description: Choose the size of the square cut from each corner of a cardboard sheet and find the cut that folds into the open box with the greatest volume.
-image: /sims/optimization-challenge-maximum-volume-box/optimization-challenge-maximum-volume-box.png
-og:image: /sims/optimization-challenge-maximum-volume-box/optimization-challenge-maximum-volume-box.png
-twitter:image: /sims/optimization-challenge-maximum-volume-box/optimization-challenge-maximum-volume-box.png
+image: sims/optimization-challenge-maximum-volume-box/optimization-challenge-maximum-volume-box.png
+og:image: sims/optimization-challenge-maximum-volume-box/optimization-challenge-maximum-volume-box.png
+twitter:image: sims/optimization-challenge-maximum-volume-box/optimization-challenge-maximum-volume-box.png
 social:
    cards: false
 quality_score: 0

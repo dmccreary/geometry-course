@@ -1,9 +1,9 @@
 ---
 title: Completing the Square for Circles
 description: Interactive p5.js MicroSim for completing the square for circles.
-image: /sims/completing-square-circles/completing-square-circles.png
-og:image: /sims/completing-square-circles/completing-square-circles.png
-twitter:image: /sims/completing-square-circles/completing-square-circles.png
+image: sims/completing-square-circles/completing-square-circles.png
+og:image: sims/completing-square-circles/completing-square-circles.png
+twitter:image: sims/completing-square-circles/completing-square-circles.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Bisect Segment Steps
 description: Reference diagram showing the four-step construction of a segment bisector and perpendicular bisector.
-image: /sims/bisect-segment-steps/bisect-segment-steps.png
-og:image: /sims/bisect-segment-steps/bisect-segment-steps.png
-twitter:image: /sims/bisect-segment-steps/bisect-segment-steps.png
+image: sims/bisect-segment-steps/bisect-segment-steps.png
+og:image: sims/bisect-segment-steps/bisect-segment-steps.png
+twitter:image: sims/bisect-segment-steps/bisect-segment-steps.png
 social:
    cards: false
 quality_score: 85

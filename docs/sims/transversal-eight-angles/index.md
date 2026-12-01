@@ -1,9 +1,9 @@
 ---
 title: Eight Angles Formed by Parallel Lines and a Transversal
 description: Static diagram showing two parallel lines cut by a transversal with all eight angles numbered and labeled.
-image: /sims/transversal-eight-angles/transversal-eight-angles.png
-og:image: /sims/transversal-eight-angles/transversal-eight-angles.png
-twitter:image: /sims/transversal-eight-angles/transversal-eight-angles.png
+image: sims/transversal-eight-angles/transversal-eight-angles.png
+og:image: sims/transversal-eight-angles/transversal-eight-angles.png
+twitter:image: sims/transversal-eight-angles/transversal-eight-angles.png
 social:
    cards: false
 quality_score: 85

@@ -2,9 +2,9 @@
 title: Conditional Statement Transformer
 description: An interactive MicroSim that generates the converse, inverse, and contrapositive of geometric conditional statements and displays their truth values.
 quality_score: 90
-image: /sims/conditional-statement-transformer/conditional-statement-transformer.png
-og:image: /sims/conditional-statement-transformer/conditional-statement-transformer.png
-twitter:image: /sims/conditional-statement-transformer/conditional-statement-transformer.png
+image: sims/conditional-statement-transformer/conditional-statement-transformer.png
+og:image: sims/conditional-statement-transformer/conditional-statement-transformer.png
+twitter:image: sims/conditional-statement-transformer/conditional-statement-transformer.png
 social:
    cards: false
 ---

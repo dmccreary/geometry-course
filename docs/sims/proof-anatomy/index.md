@@ -1,9 +1,9 @@
 ---
 title: The Anatomy of a Proof
 description: Interactive diagram showing the essential components of every geometric proof - Given, Logical Steps, and Prove.
-image: /sims/proof-anatomy/proof-anatomy.png
-og:image: /sims/proof-anatomy/proof-anatomy.png
-twitter:image: /sims/proof-anatomy/proof-anatomy.png
+image: sims/proof-anatomy/proof-anatomy.png
+og:image: sims/proof-anatomy/proof-anatomy.png
+twitter:image: sims/proof-anatomy/proof-anatomy.png
 social:
    cards: false
 quality_score: 85

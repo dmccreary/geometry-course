@@ -1,9 +1,9 @@
 ---
 title: Triangle Congruence Identifier
 description: Interactive practice tool for identifying which triangle congruence criterion applies to given triangle pairs.
-image: /sims/triangle-congruence-identifier/triangle-congruence-identifier.png
-og:image: /sims/triangle-congruence-identifier/triangle-congruence-identifier.png
-twitter:image: /sims/triangle-congruence-identifier/triangle-congruence-identifier.png
+image: sims/triangle-congruence-identifier/triangle-congruence-identifier.png
+og:image: sims/triangle-congruence-identifier/triangle-congruence-identifier.png
+twitter:image: sims/triangle-congruence-identifier/triangle-congruence-identifier.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Angle Problem Solver
 description: Interactive practice tool for solving angle relationship problems with step-by-step hints and feedback.
-image: /sims/angle-problem-solver/angle-problem-solver.png
-og:image: /sims/angle-problem-solver/angle-problem-solver.png
-twitter:image: /sims/angle-problem-solver/angle-problem-solver.png
+image: sims/angle-problem-solver/angle-problem-solver.png
+og:image: sims/angle-problem-solver/angle-problem-solver.png
+twitter:image: sims/angle-problem-solver/angle-problem-solver.png
 social:
    cards: false
 quality_score: 85

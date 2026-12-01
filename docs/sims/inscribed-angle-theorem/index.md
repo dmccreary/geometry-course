@@ -1,9 +1,9 @@
 ---
 title: Central and Inscribed Angles
 description: Interactive p5.js MicroSim for central and inscribed angles.
-image: /sims/inscribed-angle-theorem/inscribed-angle-theorem.png
-og:image: /sims/inscribed-angle-theorem/inscribed-angle-theorem.png
-twitter:image: /sims/inscribed-angle-theorem/inscribed-angle-theorem.png
+image: sims/inscribed-angle-theorem/inscribed-angle-theorem.png
+og:image: sims/inscribed-angle-theorem/inscribed-angle-theorem.png
+twitter:image: sims/inscribed-angle-theorem/inscribed-angle-theorem.png
 social:
    cards: false
 quality_score: 0

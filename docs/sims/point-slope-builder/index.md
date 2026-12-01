@@ -1,9 +1,9 @@
 ---
 title: Point-Slope Form Builder
 description: Interactive tool for building line equations using point-slope form with draggable point and slope slider.
-image: /sims/point-slope-builder/point-slope-builder.png
-og:image: /sims/point-slope-builder/point-slope-builder.png
-twitter:image: /sims/point-slope-builder/point-slope-builder.png
+image: sims/point-slope-builder/point-slope-builder.png
+og:image: sims/point-slope-builder/point-slope-builder.png
+twitter:image: sims/point-slope-builder/point-slope-builder.png
 social:
    cards: false
 quality_score: 85

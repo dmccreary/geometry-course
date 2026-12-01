@@ -1,9 +1,9 @@
 ---
 title: Conditional Statement Truth Explorer
 description: Interactive exploration of when conditional statements are true or false based on hypothesis and conclusion truth values.
-image: /sims/conditional-truth-explorer/conditional-truth-explorer.png
-og:image: /sims/conditional-truth-explorer/conditional-truth-explorer.png
-twitter:image: /sims/conditional-truth-explorer/conditional-truth-explorer.png
+image: sims/conditional-truth-explorer/conditional-truth-explorer.png
+og:image: sims/conditional-truth-explorer/conditional-truth-explorer.png
+twitter:image: sims/conditional-truth-explorer/conditional-truth-explorer.png
 social:
    cards: false
 quality_score: 85

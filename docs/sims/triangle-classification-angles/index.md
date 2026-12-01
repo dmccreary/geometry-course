@@ -1,9 +1,9 @@
 ---
 title: Triangle Classification by Angles
 description: Interactive diagram showing acute, right, and obtuse triangles classified by their angle measures.
-image: /sims/triangle-classification-angles/triangle-classification-angles.png
-og:image: /sims/triangle-classification-angles/triangle-classification-angles.png
-twitter:image: /sims/triangle-classification-angles/triangle-classification-angles.png
+image: sims/triangle-classification-angles/triangle-classification-angles.png
+og:image: sims/triangle-classification-angles/triangle-classification-angles.png
+twitter:image: sims/triangle-classification-angles/triangle-classification-angles.png
 social:
    cards: false
 quality_score: 85

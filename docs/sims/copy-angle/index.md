@@ -1,9 +1,9 @@
 ---
 title: Copy an Angle Construction
 description: Step-by-step interactive tutorial for copying an angle using compass and straightedge.
-image: /sims/copy-angle/copy-angle.png
-og:image: /sims/copy-angle/copy-angle.png
-twitter:image: /sims/copy-angle/copy-angle.png
+image: sims/copy-angle/copy-angle.png
+og:image: sims/copy-angle/copy-angle.png
+twitter:image: sims/copy-angle/copy-angle.png
 social:
    cards: false
 quality_score: 85

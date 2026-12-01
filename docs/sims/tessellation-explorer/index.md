@@ -1,9 +1,9 @@
 ---
 title: Tessellation Explorer
 description: Interactive visualization of the three regular tessellations - triangles, squares, and hexagons.
-image: /sims/tessellation-explorer/tessellation-explorer.png
-og:image: /sims/tessellation-explorer/tessellation-explorer.png
-twitter:image: /sims/tessellation-explorer/tessellation-explorer.png
+image: sims/tessellation-explorer/tessellation-explorer.png
+og:image: sims/tessellation-explorer/tessellation-explorer.png
+twitter:image: sims/tessellation-explorer/tessellation-explorer.png
 social:
    cards: false
 ---

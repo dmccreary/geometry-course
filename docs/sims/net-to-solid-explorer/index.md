@@ -1,9 +1,9 @@
 ---
 title: Net to Solid Explorer
 description: Fold the net of a cube, prism, or pyramid into its solid with a slider, and click a face of the net to follow it into place.
-image: /sims/net-to-solid-explorer/net-to-solid-explorer.png
-og:image: /sims/net-to-solid-explorer/net-to-solid-explorer.png
-twitter:image: /sims/net-to-solid-explorer/net-to-solid-explorer.png
+image: sims/net-to-solid-explorer/net-to-solid-explorer.png
+og:image: sims/net-to-solid-explorer/net-to-solid-explorer.png
+twitter:image: sims/net-to-solid-explorer/net-to-solid-explorer.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Midpoint Explorer with Verification
 description: Interactive exploration of the midpoint formula with draggable points and distance verification.
-image: /sims/midpoint-explorer/midpoint-explorer.png
-og:image: /sims/midpoint-explorer/midpoint-explorer.png
-twitter:image: /sims/midpoint-explorer/midpoint-explorer.png
+image: sims/midpoint-explorer/midpoint-explorer.png
+og:image: sims/midpoint-explorer/midpoint-explorer.png
+twitter:image: sims/midpoint-explorer/midpoint-explorer.png
 social:
    cards: false
 quality_score: 85

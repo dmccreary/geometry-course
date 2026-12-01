@@ -2,8 +2,10 @@
 title: Angle Pairs
 description: An interactive MicroSim exploring different types of angle pairs including complementary, supplementary, vertical, and adjacent angles.
 quality_score: 45
-image: /sims/angle-pairs/angle-pairs.png
-og:image: /sims/angle-pairs/angle-pairs.png
+image: sims/angle-pairs/angle-pairs.png
+og:image: sims/angle-pairs/angle-pairs.png
+social:
+   cards: false
 ---
 
 # Angle Pairs

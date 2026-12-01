@@ -2,8 +2,10 @@
 title: Learning Graph Viewer
 description: An interactive vis.js network graph viewer for exploring geometry concepts and their dependencies with search, filtering, and statistics.
 quality_score: 65
-image: /sims/graph-viewer/graph-viewer.png
-og:image: /sims/graph-viewer/graph-viewer.png
+image: sims/graph-viewer/graph-viewer.png
+og:image: sims/graph-viewer/graph-viewer.png
+social:
+   cards: false
 ---
 
 # Learning Graph Viewer

@@ -1,9 +1,9 @@
 ---
 title: Angle Relationships in Circles
 description: Interactive p5.js MicroSim for angle relationships in circles.
-image: /sims/circle-angle-theorems/circle-angle-theorems.png
-og:image: /sims/circle-angle-theorems/circle-angle-theorems.png
-twitter:image: /sims/circle-angle-theorems/circle-angle-theorems.png
+image: sims/circle-angle-theorems/circle-angle-theorems.png
+og:image: sims/circle-angle-theorems/circle-angle-theorems.png
+twitter:image: sims/circle-angle-theorems/circle-angle-theorems.png
 social:
    cards: false
 quality_score: 0

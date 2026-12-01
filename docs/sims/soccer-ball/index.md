@@ -2,8 +2,10 @@
 title: Soccer Ball - Truncated Icosahedron
 description: An interactive 3D MicroSim demonstrating the geometry of a soccer ball (truncated icosahedron) with 12 black pentagonal faces and 20 white hexagonal faces.
 quality_score: 85
-image: /sims/soccer-ball/soccer-ball.png
-og:image: /sims/soccer-ball/soccer-ball.png
+image: sims/soccer-ball/soccer-ball.png
+og:image: sims/soccer-ball/soccer-ball.png
+social:
+   cards: false
 ---
 
 # Soccer Ball - Truncated Icosahedron

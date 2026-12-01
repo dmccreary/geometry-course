@@ -1,9 +1,9 @@
 ---
 title: Parallel and Perpendicular Line Explorer
 description: Interactive tool for exploring parallel and perpendicular line relationships with slope verification.
-image: /sims/parallel-perpendicular-explorer/parallel-perpendicular-explorer.png
-og:image: /sims/parallel-perpendicular-explorer/parallel-perpendicular-explorer.png
-twitter:image: /sims/parallel-perpendicular-explorer/parallel-perpendicular-explorer.png
+image: sims/parallel-perpendicular-explorer/parallel-perpendicular-explorer.png
+og:image: sims/parallel-perpendicular-explorer/parallel-perpendicular-explorer.png
+twitter:image: sims/parallel-perpendicular-explorer/parallel-perpendicular-explorer.png
 social:
    cards: false
 quality_score: 85

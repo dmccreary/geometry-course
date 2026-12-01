@@ -1,9 +1,9 @@
 ---
 title: Inscribed and Circumscribed Polygons
 description: Interactive p5.js MicroSim for inscribed and circumscribed polygons.
-image: /sims/inscribed-circumscribed-polygons/inscribed-circumscribed-polygons.png
-og:image: /sims/inscribed-circumscribed-polygons/inscribed-circumscribed-polygons.png
-twitter:image: /sims/inscribed-circumscribed-polygons/inscribed-circumscribed-polygons.png
+image: sims/inscribed-circumscribed-polygons/inscribed-circumscribed-polygons.png
+og:image: sims/inscribed-circumscribed-polygons/inscribed-circumscribed-polygons.png
+twitter:image: sims/inscribed-circumscribed-polygons/inscribed-circumscribed-polygons.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Composition of Transformations
 description: Interactive tool for exploring sequences of transformations showing how order matters.
-image: /sims/composition-transformations/composition-transformations.png
-og:image: /sims/composition-transformations/composition-transformations.png
-twitter:image: /sims/composition-transformations/composition-transformations.png
+image: sims/composition-transformations/composition-transformations.png
+og:image: sims/composition-transformations/composition-transformations.png
+twitter:image: sims/composition-transformations/composition-transformations.png
 social:
    cards: false
 quality_score: 85

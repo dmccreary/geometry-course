@@ -1,9 +1,9 @@
 ---
 title: Angle Classification Quiz
 description: Interactive quiz game for practicing angle classification as acute, right, obtuse, or straight.
-image: /sims/angle-classification-quiz/angle-classification-quiz.png
-og:image: /sims/angle-classification-quiz/angle-classification-quiz.png
-twitter:image: /sims/angle-classification-quiz/angle-classification-quiz.png
+image: sims/angle-classification-quiz/angle-classification-quiz.png
+og:image: sims/angle-classification-quiz/angle-classification-quiz.png
+twitter:image: sims/angle-classification-quiz/angle-classification-quiz.png
 social:
    cards: false
 quality_score: 85

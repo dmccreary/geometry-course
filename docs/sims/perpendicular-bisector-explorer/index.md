@@ -1,9 +1,9 @@
 ---
 title: Perpendicular Bisector Explorer
 description: Interactive construction and exploration of the perpendicular bisector's equidistant property.
-image: /sims/perpendicular-bisector-explorer/perpendicular-bisector-explorer.png
-og:image: /sims/perpendicular-bisector-explorer/perpendicular-bisector-explorer.png
-twitter:image: /sims/perpendicular-bisector-explorer/perpendicular-bisector-explorer.png
+image: sims/perpendicular-bisector-explorer/perpendicular-bisector-explorer.png
+og:image: sims/perpendicular-bisector-explorer/perpendicular-bisector-explorer.png
+twitter:image: sims/perpendicular-bisector-explorer/perpendicular-bisector-explorer.png
 social:
    cards: false
 quality_score: 85

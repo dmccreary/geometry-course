@@ -1,9 +1,9 @@
 ---
 title: Circle Segment Visualization
 description: Interactive p5.js MicroSim for circle segment visualization.
-image: /sims/circle-segment-vs-sector/circle-segment-vs-sector.png
-og:image: /sims/circle-segment-vs-sector/circle-segment-vs-sector.png
-twitter:image: /sims/circle-segment-vs-sector/circle-segment-vs-sector.png
+image: sims/circle-segment-vs-sector/circle-segment-vs-sector.png
+og:image: sims/circle-segment-vs-sector/circle-segment-vs-sector.png
+twitter:image: sims/circle-segment-vs-sector/circle-segment-vs-sector.png
 social:
    cards: false
 quality_score: 0

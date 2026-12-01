@@ -1,9 +1,9 @@
 ---
 title: Flow Chart Proof
 description: Interactive flow chart proof of the Vertical Angles Theorem with step-by-step reveal and auto-play.
-image: /sims/flow-chart-proof/flow-chart-proof.png
-og:image: /sims/flow-chart-proof/flow-chart-proof.png
-twitter:image: /sims/flow-chart-proof/flow-chart-proof.png
+image: sims/flow-chart-proof/flow-chart-proof.png
+og:image: sims/flow-chart-proof/flow-chart-proof.png
+twitter:image: sims/flow-chart-proof/flow-chart-proof.png
 social:
    cards: false
 quality_score: 85

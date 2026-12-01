@@ -23,7 +23,7 @@ You don't need any prior geometry knowledge—we start from the very beginning w
 
 ### How are MicroSims used in this course?
 
-**MicroSims** are interactive micro-simulations built with p5.js that let you explore geometric concepts dynamically. Each MicroSim is a standalone HTML application you can run in your browser. You can adjust sliders, drag points, rotate shapes, and watch geometric relationships change in real-time. MicroSims help you discover patterns inductively before proving them deductively. They're embedded directly in chapter pages and also available in the [MicroSims gallery](../sims/index.md).
+**MicroSims** are interactive micro-simulations built with p5.js that let you explore geometric concepts dynamically. Each MicroSim is a standalone HTML application you can run in your browser. You can adjust sliders, drag points, rotate shapes, and watch geometric relationships change in real-time. MicroSims help you discover patterns inductively before proving them deductively. They're embedded directly in chapter pages and also available in the [MicroSims gallery](sims/index.md).
 
 ### How long does this course take to complete?
 
@@ -31,11 +31,11 @@ The course contains 12 comprehensive chapters covering all standard high school 
 
 ### What makes this course different from traditional geometry textbooks?
 
-This course emphasizes **visual discovery** and **interactive exploration** through MicroSims rather than just reading and memorizing. You'll use dynamic geometry tools to move shapes, watch transformations, explore triangles and circles in 3D, and model real-world objects. The course connects geometric ideas to real applications—from honeycombs to roller coasters, from kaleidoscopes to architecture. It also uses the [learning graph](../learning-graph/index.md) to show concept dependencies and progression.
+This course emphasizes **visual discovery** and **interactive exploration** through MicroSims rather than just reading and memorizing. You'll use dynamic geometry tools to move shapes, watch transformations, explore triangles and circles in 3D, and model real-world objects. The course connects geometric ideas to real applications—from honeycombs to roller coasters, from kaleidoscopes to architecture. It also uses the [learning graph](learning-graph/index.md) to show concept dependencies and progression.
 
 ### How do I navigate through the course?
 
-Start with [Chapter 1: Foundations of Geometry](../chapters/01-foundations-of-geometry/index.md) to build your foundation of points, lines, planes, and reasoning. Each chapter builds on previous ones, so follow the sequence. Use the navigation menu to jump to specific chapters, check the [learning graph](../learning-graph/index.md) to see concept relationships, and explore the [glossary](../glossary.md) for term definitions. The [MicroSims gallery](../sims/index.md) provides all interactive simulations in one place.
+Start with [Chapter 1: Foundations of Geometry](chapters/01-foundations-of-geometry/index.md) to build your foundation of points, lines, planes, and reasoning. Each chapter builds on previous ones, so follow the sequence. Use the navigation menu to jump to specific chapters, check the [learning graph](learning-graph/index.md) to see concept relationships, and explore the [glossary](glossary.md) for term definitions. The [MicroSims gallery](sims/index.md) provides all interactive simulations in one place.
 
 ### Do I need any special software or tools?
 
@@ -46,7 +46,7 @@ No special software is required! The course runs entirely in your web browser. M
 
 ### What is the learning graph and how do I use it?
 
-The [learning graph](../learning-graph/index.md) is a visual network showing all 200 concepts in the course and their dependencies. Each concept is a node, and arrows show prerequisite relationships. You can:
+The [learning graph](learning-graph/index.md) is a visual network showing all 200 concepts in the course and their dependencies. Each concept is a node, and arrows show prerequisite relationships. You can:
 - Click nodes to see concept definitions
 - Explore paths through the content
 - Identify what you need to learn first
@@ -70,7 +70,7 @@ The course covers 9 major units across 12 chapters:
 11. **Area & Volume:** 2D and 3D measurement, Cavalieri's Principle
 12. **Applications:** Modeling with geometry, real-world design
 
-See the [course description](../course-description.md) for complete details.
+See the [course description](course-description.md) for complete details.
 
 ### What topics are NOT covered in this course?
 
@@ -90,7 +90,7 @@ To maintain focus on high school geometry fundamentals, this course does NOT inc
 Practice problems appear at the end of each chapter. Work through them after reading the chapter and exploring the MicroSims. Try solving problems on your own first, then check the provided solutions. If you get stuck:
 1. Review the relevant chapter section
 2. Explore the related MicroSim to visualize the concept
-3. Check the [glossary](../glossary.md) for term definitions
+3. Check the [glossary](glossary.md) for term definitions
 4. Look at the learning graph to see prerequisite concepts
 
 Practice is essential for mastery—geometry requires both understanding concepts and applying them to solve problems.
@@ -111,23 +111,23 @@ For additional help, work with classmates, form study groups, or consult with yo
 
 ### What is a point in geometry?
 
-A **point** represents a specific location in space with no length, width, or thickness—it exists purely as a position. Points are named with capital letters (Point A, Point B) and represented as small dots in drawings. Think of a point like a star in the night sky or an exact address on a map—it marks a location but doesn't take up any space itself. Points are one of the three undefined terms that form the foundation of all geometry. See [Chapter 1: Foundations of Geometry](../chapters/01-foundations-of-geometry/index.md#point) for more details.
+A **point** represents a specific location in space with no length, width, or thickness—it exists purely as a position. Points are named with capital letters (Point A, Point B) and represented as small dots in drawings. Think of a point like a star in the night sky or an exact address on a map—it marks a location but doesn't take up any space itself. Points are one of the three undefined terms that form the foundation of all geometry. See [Chapter 1: Foundations of Geometry](chapters/01-foundations-of-geometry/index.md#point) for more details.
 
 ### What is a line and how is it different from a line segment?
 
-A **line** is a straight path extending infinitely in both directions with no thickness, named by any two points on it (line AB or $\overleftrightarrow{AB}$). A **line segment** is the part of a line between two endpoints with measurable, finite length, named by its endpoints ($\overline{AB}$). The key difference: lines extend forever (arrows on both ends), while segments have definite length between two endpoints (no arrows). A line segment is the shortest path between two points. Learn more in [Chapter 1: Points, Lines, and Planes](../chapters/01-foundations-of-geometry/index.md#line-segment).
+A **line** is a straight path extending infinitely in both directions with no thickness, named by any two points on it (line AB or $\overleftrightarrow{AB}$). A **line segment** is the part of a line between two endpoints with measurable, finite length, named by its endpoints ($\overline{AB}$). The key difference: lines extend forever (arrows on both ends), while segments have definite length between two endpoints (no arrows). A line segment is the shortest path between two points. Learn more in [Chapter 1: Points, Lines, and Planes](chapters/01-foundations-of-geometry/index.md#line-segment).
 
 ### What is a plane?
 
-A **plane** is a flat, two-dimensional surface extending infinitely in all directions with no thickness. Think of a perfectly smooth, endless tabletop or calm ocean surface. Planes are named by any three non-collinear points or by a single capital letter (Plane M). The floor of a classroom, a mirror's surface, or a calm lake all approximate planes in the physical world. Planes have length and width but no thickness. Explore this concept in [Chapter 1: Core Terms](../chapters/01-foundations-of-geometry/index.md#plane).
+A **plane** is a flat, two-dimensional surface extending infinitely in all directions with no thickness. Think of a perfectly smooth, endless tabletop or calm ocean surface. Planes are named by any three non-collinear points or by a single capital letter (Plane M). The floor of a classroom, a mirror's surface, or a calm lake all approximate planes in the physical world. Planes have length and width but no thickness. Explore this concept in [Chapter 1: Core Terms](chapters/01-foundations-of-geometry/index.md#plane).
 
 ### What are collinear points?
 
-**Collinear points** are points that all lie on the same line. Any two points are always collinear (you can always draw a line through two points), but three or more points may or may not be collinear. For example, if points A, B, and C all lie on line $\overleftrightarrow{AC}$, they are collinear. The centers of three cities along a straight highway are collinear, but the corners of a triangle are NOT collinear. See [Chapter 1: Point Relationships](../chapters/01-foundations-of-geometry/index.md#collinear-points).
+**Collinear points** are points that all lie on the same line. Any two points are always collinear (you can always draw a line through two points), but three or more points may or may not be collinear. For example, if points A, B, and C all lie on line $\overleftrightarrow{AC}$, they are collinear. The centers of three cities along a straight highway are collinear, but the corners of a triangle are NOT collinear. See [Chapter 1: Point Relationships](chapters/01-foundations-of-geometry/index.md#collinear-points).
 
 ### What are coplanar points?
 
-**Coplanar points** are points that all lie on the same plane. Any three points are always coplanar (you can always fit a plane through three points), but four or more points may or may not be coplanar. For example, the four corners of a rectangular table are coplanar, but the four corners of a pyramid are NOT all coplanar. All points in a 2D drawing are coplanar because they're all on the paper. Learn more in [Chapter 1: Point Relationships](../chapters/01-foundations-of-geometry/index.md#coplanar-points).
+**Coplanar points** are points that all lie on the same plane. Any three points are always coplanar (you can always fit a plane through three points), but four or more points may or may not be coplanar. For example, the four corners of a rectangular table are coplanar, but the four corners of a pyramid are NOT all coplanar. All points in a 2D drawing are coplanar because they're all on the paper. Learn more in [Chapter 1: Point Relationships](chapters/01-foundations-of-geometry/index.md#coplanar-points).
 
 ### What is the difference between inductive and deductive reasoning?
 
@@ -137,7 +137,7 @@ A **plane** is a flat, two-dimensional surface extending infinitely in all direc
 
 **Example - Deductive:** Given "all rectangles have four right angles" and "figure ABCD is a rectangle," logically conclude "ABCD has four right angles" (guaranteed true).
 
-Geometry uses inductive reasoning to discover patterns and deductive reasoning to prove them. See [Chapter 1: Mathematical Reasoning](../chapters/01-foundations-of-geometry/index.md#inductive-reasoning).
+Geometry uses inductive reasoning to discover patterns and deductive reasoning to prove them. See [Chapter 1: Mathematical Reasoning](chapters/01-foundations-of-geometry/index.md#inductive-reasoning).
 
 ### What is a conditional statement?
 
@@ -147,7 +147,7 @@ A **conditional statement** (also called an "if-then statement") has two parts: 
 - **Hypothesis:** two angles are vertical
 - **Conclusion:** they are congruent
 
-Conditional statements are fundamental to logical reasoning and proof writing in geometry. They're considered true in all cases except when a true hypothesis leads to a false conclusion. Learn more in [Chapter 2: Logic and Proof](../chapters/02-logic-and-proof/index.md#conditional-statements).
+Conditional statements are fundamental to logical reasoning and proof writing in geometry. They're considered true in all cases except when a true hypothesis leads to a false conclusion. Learn more in [Chapter 2: Logic and Proof](chapters/02-logic-and-proof/index.md#conditional-statements).
 
 ### What is the contrapositive of a conditional statement?
 
@@ -157,7 +157,7 @@ The **contrapositive** of "If p, then q" is "If not q, then not p" (symbolically
 - **Original:** "If a quadrilateral is a square, then it has four right angles." (TRUE)
 - **Contrapositive:** "If a quadrilateral does not have four right angles, then it is not a square." (TRUE)
 
-This equivalence is powerful in proofs—sometimes proving the contrapositive is easier than proving the original! See [Chapter 2: Contrapositive](../chapters/02-logic-and-proof/index.md#related-conditional-statements).
+This equivalence is powerful in proofs—sometimes proving the contrapositive is easier than proving the original! See [Chapter 2: Contrapositive](chapters/02-logic-and-proof/index.md#related-conditional-statements).
 
 ### What is the difference between a postulate and a theorem?
 
@@ -171,7 +171,7 @@ A **postulate** (or axiom) is a statement accepted as true without proof—a bas
 - Vertical angles are congruent
 - The sum of interior angles of a triangle is 180°
 
-Think of postulates as the "rules of the game" and theorems as "discoveries" we make by following those rules logically. Learn more in [Chapter 2: Postulates and Theorems](../chapters/02-logic-and-proof/index.md#postulates-and-theorems).
+Think of postulates as the "rules of the game" and theorems as "discoveries" we make by following those rules logically. Learn more in [Chapter 2: Postulates and Theorems](chapters/02-logic-and-proof/index.md#postulates-and-theorems).
 
 ### What is a proof?
 
@@ -181,7 +181,7 @@ A **proof** is a logical argument using postulates, definitions, and previously 
 3. **Logical steps** (how we get from given to prove)
 4. **Reasons** (justification for each step)
 
-Proofs can be written in different formats: two-column proof, paragraph proof, flow chart proof, indirect proof (contradiction), or coordinate proof. Regardless of format, all proofs follow the same logical structure. Explore proof techniques in [Chapter 2: Logic and Proof](../chapters/02-logic-and-proof/index.md#proofs).
+Proofs can be written in different formats: two-column proof, paragraph proof, flow chart proof, indirect proof (contradiction), or coordinate proof. Regardless of format, all proofs follow the same logical structure. Explore proof techniques in [Chapter 2: Logic and Proof](chapters/02-logic-and-proof/index.md#proofs).
 
 ### What are parallel lines?
 
@@ -193,7 +193,7 @@ Proofs can be written in different formats: two-column proof, paragraph proof, f
 - Always equidistant
 - Have the same slope in coordinate geometry
 
-**Examples:** Railroad tracks, opposite sides of a rectangle, lines of latitude on a globe. See [Chapter 1: Line Relationships](../chapters/01-foundations-of-geometry/index.md#parallel-lines).
+**Examples:** Railroad tracks, opposite sides of a rectangle, lines of latitude on a globe. See [Chapter 1: Line Relationships](chapters/01-foundations-of-geometry/index.md#parallel-lines).
 
 ### What are perpendicular lines?
 
@@ -204,7 +204,7 @@ Proofs can be written in different formats: two-column proof, paragraph proof, f
 - Form four right angles at intersection
 - Their slopes are negative reciprocals in coordinate geometry
 
-**Examples:** The corner where two walls meet, the hands of a clock at 3:00 or 9:00, the x and y axes on a coordinate plane. Perpendicular lines are fundamental to constructions and coordinate geometry. Learn more in [Chapter 1: Special Line Relationships](../chapters/01-foundations-of-geometry/index.md#perpendicular-lines).
+**Examples:** The corner where two walls meet, the hands of a clock at 3:00 or 9:00, the x and y axes on a coordinate plane. Perpendicular lines are fundamental to constructions and coordinate geometry. Learn more in [Chapter 1: Special Line Relationships](chapters/01-foundations-of-geometry/index.md#perpendicular-lines).
 
 ### What are skew lines?
 
@@ -216,7 +216,7 @@ Proofs can be written in different formats: two-column proof, paragraph proof, f
 - NOT parallel (parallel requires same plane)
 - Only exist in 3D space
 
-**Example:** A highway overpass and the road beneath it going in different directions, opposite edges of a rectangular box that don't share a corner. See [Chapter 1: Line Relationships](../chapters/01-foundations-of-geometry/index.md#skew-lines).
+**Example:** A highway overpass and the road beneath it going in different directions, opposite edges of a rectangular box that don't share a corner. See [Chapter 1: Line Relationships](chapters/01-foundations-of-geometry/index.md#skew-lines).
 
 ### How do you classify angles by their measure?
 
@@ -227,7 +227,7 @@ Angles are classified into four types based on their measure in degrees:
 3. **Obtuse angle:** Measures between 90° and 180° (wide angle)
 4. **Straight angle:** Measures exactly 180° (forms a straight line)
 
-You can explore these classifications interactively in the [Angle Explorer MicroSim](../sims/angle-explorer/index.md). See [Chapter 3: Angles and Relationships](../chapters/03-angles-and-relationships/index.md#measuring-and-classifying-angles) for details.
+You can explore these classifications interactively in the [Angle Explorer MicroSim](sims/angle-explorer/index.md). See [Chapter 3: Angles and Relationships](chapters/03-angles-and-relationships/index.md#measuring-and-classifying-angles) for details.
 
 ### What are complementary angles?
 
@@ -240,7 +240,7 @@ You can explore these classifications interactively in the [Angle Explorer Micro
 - 45° and 45° are complementary (45° + 45° = 90°)
 - 25° and 65° are complementary (25° + 65° = 90°)
 
-The term "complement" comes from the idea that the two angles "complete" a right angle. Explore complementary angles in [Chapter 3: Special Angle Pairs](../chapters/03-angles-and-relationships/index.md#complementary-angles).
+The term "complement" comes from the idea that the two angles "complete" a right angle. Explore complementary angles in [Chapter 3: Special Angle Pairs](chapters/03-angles-and-relationships/index.md#complementary-angles).
 
 ### What are supplementary angles?
 
@@ -253,7 +253,7 @@ The term "complement" comes from the idea that the two angles "complete" a right
 - 90° and 90° are supplementary (90° + 90° = 180°)
 - 135° and 45° are supplementary (135° + 45° = 180°)
 
-Supplementary angles "supplement" each other to form a straight angle. See [Chapter 3: Special Angle Pairs](../chapters/03-angles-and-relationships/index.md#supplementary-angles).
+Supplementary angles "supplement" each other to form a straight angle. See [Chapter 3: Special Angle Pairs](chapters/03-angles-and-relationships/index.md#supplementary-angles).
 
 ### What are vertical angles?
 
@@ -261,7 +261,7 @@ Supplementary angles "supplement" each other to form a straight angle. See [Chap
 
 **Vertical Angles Theorem:** Vertical angles are always congruent (equal measure).
 
-When two lines intersect, they form four angles. The pairs of opposite angles are vertical angle pairs. If ∠1 = 130°, then the vertical angle ∠3 = 130° as well. You can explore this relationship in the [Vertical Angles MicroSim](../sims/angle-explorer/index.md). Learn more in [Chapter 3: Vertical Angles](../chapters/03-angles-and-relationships/index.md#vertical-angles).
+When two lines intersect, they form four angles. The pairs of opposite angles are vertical angle pairs. If ∠1 = 130°, then the vertical angle ∠3 = 130° as well. You can explore this relationship in the [Vertical Angles MicroSim](sims/angle-explorer/index.md). Learn more in [Chapter 3: Vertical Angles](chapters/03-angles-and-relationships/index.md#vertical-angles).
 
 ### What is a linear pair?
 
@@ -273,7 +273,7 @@ A **linear pair** is a special pair of adjacent angles whose non-common sides fo
 
 **Linear Pair Postulate:** If two angles form a linear pair, then they are supplementary.
 
-This property allows you to find unknown angles: if one angle in a linear pair is 135°, the other must be 45° (since 135° + 45° = 180°). See [Chapter 3: Linear Pairs](../chapters/03-angles-and-relationships/index.md#linear-pairs).
+This property allows you to find unknown angles: if one angle in a linear pair is 135°, the other must be 45° (since 135° + 45° = 180°). See [Chapter 3: Linear Pairs](chapters/03-angles-and-relationships/index.md#linear-pairs).
 
 ### What happens when parallel lines are cut by a transversal?
 
@@ -284,7 +284,7 @@ When a **transversal** (a line crossing two parallel lines) intersects parallel 
 3. **Alternate exterior angles** are congruent (opposite sides, outside parallels)
 4. **Same-side interior angles** are supplementary (same side, between parallels, sum to 180°)
 
-These relationships are fundamental to proving theorems about parallel lines, triangles, and polygons. Explore them in the [Parallel Lines and Transversal MicroSim](../sims/angle-pairs/index.md). See [Chapter 3: Parallel Lines and Transversals](../chapters/03-angles-and-relationships/index.md#angles-formed-by-parallel-lines-and-transversals).
+These relationships are fundamental to proving theorems about parallel lines, triangles, and polygons. Explore them in the [Parallel Lines and Transversal MicroSim](sims/angle-pairs/index.md). See [Chapter 3: Parallel Lines and Transversals](chapters/03-angles-and-relationships/index.md#angles-formed-by-parallel-lines-and-transversals).
 
 ### What is the Pythagorean Theorem?
 
@@ -298,7 +298,7 @@ where:
 
 **Example:** If a right triangle has legs of 3 and 4, the hypotenuse is 5 because $3^2 + 4^2 = 9 + 16 = 25 = 5^2$.
 
-The Pythagorean Theorem is one of the most famous and useful theorems in mathematics. Explore it in the [Pythagorean Theorem MicroSim](../sims/pythagorean-theorem/index.md). See [Chapter 10: Trigonometry](../chapters/trigonometry/index.md#pythagorean-theorem).
+The Pythagorean Theorem is one of the most famous and useful theorems in mathematics. Explore it in the [Pythagorean Theorem MicroSim](sims/pythagorean-theorem/index.md). See [Chapter 10: Trigonometry](chapters/10-similarity-trigonometry/index.md#pythagorean-theorem).
 
 ### What are congruent figures?
 
@@ -310,7 +310,7 @@ The Pythagorean Theorem is one of the most famous and useful theorems in mathema
 - Corresponding sides are equal
 - Can be matched using rigid motions
 
-**Examples:** Two identical triangles, two circles with the same radius, two identical squares. Congruence is fundamental to understanding transformations and triangle proofs. See [Chapter 6: Transformations and Congruence](../chapters/06-transformations-congruence/index.md#congruent-figures).
+**Examples:** Two identical triangles, two circles with the same radius, two identical squares. Congruence is fundamental to understanding transformations and triangle proofs. See [Chapter 6: Transformations and Congruence](chapters/06-transformations-congruence/index.md#congruent-figures).
 
 ### What are similar figures?
 
@@ -320,7 +320,7 @@ The Pythagorean Theorem is one of the most famous and useful theorems in mathema
 
 The symbol ~ means "is similar to." Similar figures can be matched using rigid motions AND dilations (size changes).
 
-**Example:** A photograph and an enlargement of it are similar—same shape, different size. All circles are similar to each other. All squares are similar to each other. Learn about similarity in [Chapter 10: Similarity and Trigonometry](../chapters/10-similarity-trigonometry/index.md#similar-figures).
+**Example:** A photograph and an enlargement of it are similar—same shape, different size. All circles are similar to each other. All squares are similar to each other. Learn about similarity in [Chapter 10: Similarity and Trigonometry](chapters/10-similarity-trigonometry/index.md#similar-figures).
 
 ### What is a transformation?
 
@@ -332,13 +332,13 @@ A **transformation** is a change in the position, size, or shape of a figure. Th
 3. **Reflection:** Flip the figure over a line (mirror)
 4. **Dilation:** Enlarge or reduce the figure (change size)
 
-The first three (translation, rotation, reflection) are **rigid motions** or **isometries** because they preserve size and shape (resulting in congruent figures). Dilation changes size but preserves shape (resulting in similar figures). Explore transformations in [Chapter 6: Transformations](../chapters/transformations/index.md#transformation).
+The first three (translation, rotation, reflection) are **rigid motions** or **isometries** because they preserve size and shape (resulting in congruent figures). Dilation changes size but preserves shape (resulting in similar figures). Explore transformations in [Chapter 6: Transformations](chapters/06-transformations-congruence/index.md#transformation).
 
 ### What is a transversal?
 
 A **transversal** is a line that intersects two or more lines at distinct points. When a transversal crosses two parallel lines, it creates eight angles with special relationships (corresponding, alternate interior, alternate exterior, same-side interior).
 
-Transversals are key to understanding angle relationships with parallel lines, which are foundational to proving theorems about triangles and polygons. The term comes from Latin meaning "to cross." See [Chapter 3: Parallel Lines and Transversals](../chapters/03-angles-and-relationships/index.md#angles-formed-by-parallel-lines-and-transversals).
+Transversals are key to understanding angle relationships with parallel lines, which are foundational to proving theorems about triangles and polygons. The term comes from Latin meaning "to cross." See [Chapter 3: Parallel Lines and Transversals](chapters/03-angles-and-relationships/index.md#angles-formed-by-parallel-lines-and-transversals).
 
 ## Technical Detail Questions
 
@@ -348,7 +348,7 @@ A **ray** starts at a specific endpoint and extends infinitely in one direction 
 
 A **line segment** has two endpoints and finite, measurable length. It's the portion of a line between two points, named by its endpoints: $\overline{AB}$ or $\overline{BA}$ (order doesn't matter).
 
-**Key difference:** Ray extends forever in one direction (one arrow); segment has definite length (no arrows). See [Chapter 1: Building with Basic Objects](../chapters/01-foundations-of-geometry/index.md#ray).
+**Key difference:** Ray extends forever in one direction (one arrow); segment has definite length (no arrows). See [Chapter 1: Building with Basic Objects](chapters/01-foundations-of-geometry/index.md#ray).
 
 ### What is a midpoint and how do you find it?
 
@@ -363,7 +363,7 @@ Simply average the x-coordinates and average the y-coordinates!
 
 **Example:** Midpoint of $A(2, 5)$ and $B(8, 11)$ is $M\left(\frac{2+8}{2}, \frac{5+11}{2}\right) = M(5, 8)$.
 
-See [Chapter 1: Midpoint](../chapters/01-foundations-of-geometry/index.md#midpoint).
+See [Chapter 1: Midpoint](chapters/01-foundations-of-geometry/index.md#midpoint).
 
 ### What is an angle bisector?
 
@@ -373,7 +373,7 @@ An **angle bisector** is a ray that divides an angle into two congruent (equal) 
 - $m\angle ABD = m\angle DBC$ (the two halves are equal)
 - $m\angle ABD = \frac{1}{2} \times m\angle ABC$ (each half is half the whole)
 
-Angle bisectors are useful in constructions, proofs, and finding special points in triangles (the incenter is where angle bisectors meet). Learn more in [Chapter 3: Angle Bisectors](../chapters/03-angles-and-relationships/index.md#angle-bisectors).
+Angle bisectors are useful in constructions, proofs, and finding special points in triangles (the incenter is where angle bisectors meet). Learn more in [Chapter 3: Angle Bisectors](chapters/03-angles-and-relationships/index.md#angle-bisectors).
 
 ### What are adjacent angles?
 
@@ -390,7 +390,7 @@ Think of adjacent angles as "neighbors" right next to each other.
 - Angles at different vertices (not adjacent)
 - Angles that overlap (not adjacent)
 
-Adjacent angles are important for understanding linear pairs and other angle relationships. See [Chapter 3: Adjacent Angles](../chapters/03-angles-and-relationships/index.md#adjacent-angles).
+Adjacent angles are important for understanding linear pairs and other angle relationships. See [Chapter 3: Adjacent Angles](chapters/03-angles-and-relationships/index.md#adjacent-angles).
 
 ### What is a conjecture?
 
@@ -401,7 +401,7 @@ A **conjecture** is an unproven statement or educated guess that you believe to 
 - First two odds: 1 + 3 = 4 = 2²
 - First three odds: 1 + 3 + 5 = 9 = 3²
 
-This pattern suggests the conjecture, but it's not proven until you use deductive reasoning. Many famous mathematical results started as conjectures before being proven (becoming theorems) or disproven (with counterexamples). Learn more in [Chapter 1: Conjecture](../chapters/01-foundations-of-geometry/index.md#conjecture).
+This pattern suggests the conjecture, but it's not proven until you use deductive reasoning. Many famous mathematical results started as conjectures before being proven (becoming theorems) or disproven (with counterexamples). Learn more in [Chapter 1: Conjecture](chapters/01-foundations-of-geometry/index.md#conjecture).
 
 ### What is a counterexample?
 
@@ -412,7 +412,7 @@ A **counterexample** is a specific example that shows a conjecture is false. Fin
 - **Counterexample:** 2 is prime AND 2 is even
 - **Conclusion:** Conjecture is FALSE
 
-The power of counterexamples is that one contradictory case invalidates a universal claim. You can test thousands of cases that seem to support a conjecture, but one counterexample proves it wrong! See [Chapter 1: Counterexample](../chapters/01-foundations-of-geometry/index.md#counterexample).
+The power of counterexamples is that one contradictory case invalidates a universal claim. You can test thousands of cases that seem to support a conjecture, but one counterexample proves it wrong! See [Chapter 1: Counterexample](chapters/01-foundations-of-geometry/index.md#counterexample).
 
 ### What is a biconditional statement?
 
@@ -427,7 +427,7 @@ A **biconditional statement** uses "if and only if" (abbreviated "iff") and mean
 - Reverse: If all sides congruent → equilateral (TRUE)
 - Biconditional: TRUE
 
-Biconditional statements are common in definitions because both directions must be true by construction. See [Chapter 2: Biconditional Statements](../chapters/02-logic-and-proof/index.md#biconditional-statements).
+Biconditional statements are common in definitions because both directions must be true by construction. See [Chapter 2: Biconditional Statements](chapters/02-logic-and-proof/index.md#biconditional-statements).
 
 ### What are corresponding angles?
 
@@ -441,7 +441,7 @@ Biconditional statements are common in definitions because both directions must 
 - ∠3 and ∠7 (both lower-right)
 - ∠4 and ∠8 (both lower-left)
 
-Explore this relationship in the [Angle Pairs MicroSim](../sims/angle-pairs/index.md). See [Chapter 3: Corresponding Angles](../chapters/03-angles-and-relationships/index.md#corresponding-angles).
+Explore this relationship in the [Angle Pairs MicroSim](sims/angle-pairs/index.md). See [Chapter 3: Corresponding Angles](chapters/03-angles-and-relationships/index.md#corresponding-angles).
 
 ### What are alternate interior angles?
 
@@ -453,7 +453,7 @@ Explore this relationship in the [Angle Pairs MicroSim](../sims/angle-pairs/inde
 - ∠3 and ∠6 (opposite sides, both interior)
 - ∠4 and ∠5 (opposite sides, both interior)
 
-These angles are "alternate" (opposite sides of transversal) and "interior" (between the parallel lines). See [Chapter 3: Alternate Interior Angles](../chapters/03-angles-and-relationships/index.md#alternate-interior-angles).
+These angles are "alternate" (opposite sides of transversal) and "interior" (between the parallel lines). See [Chapter 3: Alternate Interior Angles](chapters/03-angles-and-relationships/index.md#alternate-interior-angles).
 
 ### What are alternate exterior angles?
 
@@ -465,7 +465,7 @@ These angles are "alternate" (opposite sides of transversal) and "interior" (bet
 - ∠1 and ∠8 (opposite sides, both exterior)
 - ∠2 and ∠7 (opposite sides, both exterior)
 
-These angles are "alternate" (opposite sides) and "exterior" (outside the parallel lines). See [Chapter 3: Alternate Exterior Angles](../chapters/03-angles-and-relationships/index.md#alternate-exterior-angles).
+These angles are "alternate" (opposite sides) and "exterior" (outside the parallel lines). See [Chapter 3: Alternate Exterior Angles](chapters/03-angles-and-relationships/index.md#alternate-exterior-angles).
 
 ### What are same-side interior angles?
 
@@ -477,7 +477,7 @@ These angles are "alternate" (opposite sides) and "exterior" (outside the parall
 - ∠3 and ∠5 (same side, both interior) → $m\angle 3 + m\angle 5 = 180°$
 - ∠4 and ∠6 (same side, both interior) → $m\angle 4 + m\angle 6 = 180°$
 
-Note these angles are supplementary, NOT congruent! See [Chapter 3: Same-Side Interior Angles](../chapters/03-angles-and-relationships/index.md#same-side-interior-angles).
+Note these angles are supplementary, NOT congruent! See [Chapter 3: Same-Side Interior Angles](chapters/03-angles-and-relationships/index.md#same-side-interior-angles).
 
 ### What is the converse of a conditional statement?
 
@@ -489,7 +489,7 @@ The **converse** of "If p, then q" is "If q, then p" (symbolically: $q \rightarr
 - **Original:** "If a quadrilateral is a square, then it has four right angles." (TRUE)
 - **Converse:** "If a quadrilateral has four right angles, then it is a square." (FALSE—rectangles have four right angles but aren't squares!)
 
-Always test the converse independently—don't assume it's true just because the original is true. Learn more in [Chapter 2: Converse](../chapters/02-logic-and-proof/index.md#related-conditional-statements).
+Always test the converse independently—don't assume it's true just because the original is true. Learn more in [Chapter 2: Converse](chapters/02-logic-and-proof/index.md#related-conditional-statements).
 
 ### What is the inverse of a conditional statement?
 
@@ -501,7 +501,7 @@ The **inverse** of "If p, then q" is "If not p, then not q" (symbolically: $\neg
 - **Original:** "If a quadrilateral is a square, then it has four right angles." (TRUE)
 - **Inverse:** "If a quadrilateral is not a square, then it does not have four right angles." (FALSE—rectangles aren't squares but have four right angles!)
 
-Interestingly, the inverse and converse are logically equivalent to each other (both true or both false), but not necessarily equivalent to the original. See [Chapter 2: Inverse](../chapters/02-logic-and-proof/index.md#related-conditional-statements).
+Interestingly, the inverse and converse are logically equivalent to each other (both true or both false), but not necessarily equivalent to the original. See [Chapter 2: Inverse](chapters/02-logic-and-proof/index.md#related-conditional-statements).
 
 ### What is the Distance Formula?
 
@@ -514,7 +514,7 @@ This formula comes from the Pythagorean Theorem—the distance is the hypotenuse
 **Example:** Distance between $A(1, 2)$ and $B(4, 6)$:
 $$d = \sqrt{(4-1)^2 + (6-2)^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5$$
 
-The Distance Formula is essential for coordinate proofs and coordinate geometry. See [Chapter 5: Coordinate Geometry](../chapters/05-coordinate-geometry/index.md#distance-formula).
+The Distance Formula is essential for coordinate proofs and coordinate geometry. See [Chapter 5: Coordinate Geometry](chapters/05-coordinate-geometry/index.md#distance-formula).
 
 ### What is slope and how do you calculate it?
 
@@ -530,7 +530,7 @@ $$m = \frac{y_2 - y_1}{x_2 - x_1} = \frac{\text{rise}}{\text{run}}$$
 
 **Parallel lines** have equal slopes. **Perpendicular lines** have slopes that are negative reciprocals (if $m_1 = 2$, then $m_2 = -\frac{1}{2}$).
 
-Learn more in [Chapter 5: Coordinate Geometry](../chapters/05-coordinate-geometry/index.md#slope).
+Learn more in [Chapter 5: Coordinate Geometry](chapters/05-coordinate-geometry/index.md#slope).
 
 ### What are the trigonometric ratios?
 
@@ -549,7 +549,7 @@ $$\tan(\theta) = \frac{\text{opposite}}{\text{adjacent}}$$
 - **C**osine = **A**djacent / **H**ypotenuse
 - **T**angent = **O**pposite / **A**djacent
 
-These ratios let you find unknown sides or angles in right triangles and solve real-world problems involving heights, distances, and angles. Explore trig ratios in the [Sine and Cosine MicroSim](../sims/sine-and-cosine-circle/index.md). See [Chapter 10: Trigonometry](../chapters/10-similarity-trigonometry/index.md#sine-ratio).
+These ratios let you find unknown sides or angles in right triangles and solve real-world problems involving heights, distances, and angles. Explore trig ratios in the [Sine and Cosine MicroSim](sims/sine-and-cosine-circle/index.md). See [Chapter 10: Trigonometry](chapters/10-similarity-trigonometry/index.md#sine-ratio).
 
 ### What is the equation of a circle?
 
@@ -567,7 +567,7 @@ $$(x - h)^2 + (y - k)^2 = r^2$$
 **Example:** Circle with center $(3, -2)$ and radius 5:
 $$(x - 3)^2 + (y + 2)^2 = 25$$
 
-Learn about circles in [Chapter 11: Circles](../chapters/11-circles/index.md#equation-of-circle).
+Learn about circles in [Chapter 11: Circles](chapters/11-circles/index.md#equation-of-circle).
 
 ### What are rigid motions?
 
@@ -584,7 +584,7 @@ Rigid motions preserve:
 
 **Non-rigid motion:** Dilation (changes size but preserves shape, creating similar figures)
 
-Rigid motions define congruence: two figures are congruent if and only if one can be mapped to the other using rigid motions. See [Chapter 6: Transformations](../chapters/transformations/index.md#rigid-motion).
+Rigid motions define congruence: two figures are congruent if and only if one can be mapped to the other using rigid motions. See [Chapter 6: Transformations](chapters/06-transformations-congruence/index.md#rigid-motion).
 
 ## Common Challenges
 
@@ -603,7 +603,7 @@ Use these memory tricks:
 
 Or remember: "**C**omplementary = **C**orner (90°), **S**upplementary = **S**traight (180°)"
 
-See [Chapter 3: Special Angle Pairs](../chapters/03-angles-and-relationships/index.md#complementary-angles).
+See [Chapter 3: Special Angle Pairs](chapters/03-angles-and-relationships/index.md#complementary-angles).
 
 ### Why are vertical angles always congruent?
 
@@ -616,7 +616,7 @@ When two lines intersect forming angles ∠1, ∠2, ∠3, ∠4:
 - Therefore: $m\angle 1 + m\angle 2 = m\angle 2 + m\angle 3$
 - Subtract $m\angle 2$ from both sides: $m\angle 1 = m\angle 3$ ✓
 
-This works for any pair of vertical angles! They're forced to be equal because they both supplement the same angle. Explore this in the [Vertical Angles Explorer MicroSim](../sims/angle-explorer/index.md). Learn more in [Chapter 3: Vertical Angles](../chapters/03-angles-and-relationships/index.md#vertical-angles).
+This works for any pair of vertical angles! They're forced to be equal because they both supplement the same angle. Explore this in the [Vertical Angles Explorer MicroSim](sims/angle-explorer/index.md). Learn more in [Chapter 3: Vertical Angles](chapters/03-angles-and-relationships/index.md#vertical-angles).
 
 ### How do I identify which angle relationship to use with parallel lines and transversals?
 
@@ -638,7 +638,7 @@ Use this decision tree:
    - Opposite sides → **Alternate interior angles** (congruent)
    - Same side → **Same-side interior angles** (supplementary, add to 180°)
 
-Practice with the [Parallel Lines and Transversal MicroSim](../sims/angle-pairs/index.md). See [Chapter 3: Parallel Lines and Transversals](../chapters/03-angles-and-relationships/index.md#angles-formed-by-parallel-lines-and-transversals).
+Practice with the [Parallel Lines and Transversal MicroSim](sims/angle-pairs/index.md). See [Chapter 3: Parallel Lines and Transversals](chapters/03-angles-and-relationships/index.md#angles-formed-by-parallel-lines-and-transversals).
 
 ### How do I know when to use inductive vs. deductive reasoning?
 
@@ -656,7 +656,7 @@ Practice with the [Parallel Lines and Transversal MicroSim](../sims/angle-pairs/
 - Verifying that a conjecture is always true
 - Making guaranteed conclusions from given facts
 
-**Remember:** Inductive reasoning **discovers** (but doesn't prove), deductive reasoning **proves** (with certainty). In geometry, you often use inductive reasoning first to make conjectures, then deductive reasoning to prove them. See [Chapter 1: Mathematical Reasoning](../chapters/01-foundations-of-geometry/index.md#inductive-reasoning).
+**Remember:** Inductive reasoning **discovers** (but doesn't prove), deductive reasoning **proves** (with certainty). In geometry, you often use inductive reasoning first to make conjectures, then deductive reasoning to prove them. See [Chapter 1: Mathematical Reasoning](chapters/01-foundations-of-geometry/index.md#inductive-reasoning).
 
 ### What's the easiest proof format to start with?
 
@@ -676,7 +676,7 @@ Start with **two-column proofs** because they:
 4. Every statement needs a reason!
 5. End with the "Prove" statement
 
-Once comfortable with two-column, try **paragraph proofs** (more natural language) or **flow chart proofs** (visual structure). Each format has strengths for different situations. See [Chapter 2: Two-Column Proof](../chapters/02-logic-and-proof/index.md#two-column-proof).
+Once comfortable with two-column, try **paragraph proofs** (more natural language) or **flow chart proofs** (visual structure). Each format has strengths for different situations. See [Chapter 2: Two-Column Proof](chapters/02-logic-and-proof/index.md#two-column-proof).
 
 ### How do I know which geometric formula to use?
 
@@ -720,7 +720,7 @@ Keep a formula sheet handy until these become automatic! Each formula tells you 
 - "Segments AB and CD are congruent" → $\overline{AB} \cong \overline{CD}$
 - "The length of AB equals the length of CD" → $AB = CD$ or $m\overline{AB} = m\overline{CD}$
 
-See [Chapter 6: Congruent Figures](../chapters/06-transformations-congruence/index.md#congruent-figures).
+See [Chapter 6: Congruent Figures](chapters/06-transformations-congruence/index.md#congruent-figures).
 
 ### How do I approach word problems in geometry?
 
@@ -789,7 +789,7 @@ Try these strategies:
 - Study examples with good diagrams
 - Sketch 3D objects frequently
 
-See [Chapter 12: Area and Volume](../chapters/12-area-volume-applications/index.md) for 3D geometry content.
+See [Chapter 12: Area and Volume](chapters/12-area-volume-applications/index.md) for 3D geometry content.
 
 ### How do I check if my answer is reasonable?
 
@@ -849,7 +849,7 @@ Effective geometry study strategies:
 - Review proof techniques: two-column, paragraph, coordinate
 
 **4. Connect concepts**
-- Use the [learning graph](../learning-graph/index.md) to see relationships
+- Use the [learning graph](learning-graph/index.md) to see relationships
 - Review prerequisites before new chapters
 - Identify patterns across different topics
 
@@ -913,7 +913,7 @@ Follow this proof-writing process:
 - Check for gaps in logic
 - Verify all notation is correct
 
-See [Chapter 2: Proofs](../chapters/02-logic-and-proof/index.md#proofs).
+See [Chapter 2: Proofs](chapters/02-logic-and-proof/index.md#proofs).
 
 ### When should I use a coordinate proof instead of a synthetic proof?
 
@@ -945,7 +945,7 @@ Use **synthetic proof** (traditional geometry) when:
 - Angle relationships with parallel lines
 - Triangle congruence proofs
 
-**Tip:** Try both approaches on practice problems to develop intuition for which works better! See [Chapter 2: Coordinate Proof](../chapters/02-logic-and-proof/index.md#coordinate-proof).
+**Tip:** Try both approaches on practice problems to develop intuition for which works better! See [Chapter 2: Coordinate Proof](chapters/02-logic-and-proof/index.md#coordinate-proof).
 
 ### What are the most important theorems to memorize?
 
@@ -1065,9 +1065,9 @@ Proof writing is a skill that improves dramatically with practice. Be patient wi
 - How does this relate to other concepts?
 
 **Examples:**
-- [Angle Explorer](../sims/angle-explorer/index.md): Test angle classification
-- [Pythagorean Theorem](../sims/pythagorean-theorem/index.md): Verify $a^2 + b^2 = c^2$ visually
-- [Triangle Congruence](../sims/triangle-congruence/index.md): Test SSS, SAS, ASA
+- [Angle Explorer](sims/angle-explorer/index.md): Test angle classification
+- [Pythagorean Theorem](sims/pythagorean-theorem/index.md): Verify $a^2 + b^2 = c^2$ visually
+- [Triangle Congruence](sims/triangle-congruence/index.md): Test SSS, SAS, ASA
 
 MicroSims help you discover patterns (inductive reasoning) that you then prove formally (deductive reasoning).
 
@@ -1118,7 +1118,7 @@ MicroSims help you discover patterns (inductive reasoning) that you then prove f
 - Circle (area, circumference, equation)
 - Angle relationships (complementary, supplementary, parallel lines)
 
-Check the [glossary](../glossary.md) for formula definitions and the [course description](../course-description.md) for formula summary.
+Check the [glossary](glossary.md) for formula definitions and the [course description](course-description.md) for formula summary.
 
 ### How should I check my geometric constructions?
 
@@ -1167,7 +1167,7 @@ Check the [glossary](../glossary.md) for formula definitions and the [course des
 - Approximate straightedge angles instead of constructing
 - Skipping necessary steps
 
-See [Chapter 4: Geometric Constructions](../chapters/04-geometric-constructions/index.md) for construction techniques.
+See [Chapter 4: Geometric Constructions](chapters/04-geometric-constructions/index.md) for construction techniques.
 
 ## Advanced Topics
 
@@ -1200,7 +1200,7 @@ If you can map Figure A to Figure B using only rigid motions → A ≅ B
 - Connects algebra (transformations as functions) with geometry
 - Provides intuitive understanding: "same shape and size" = "can be moved to coincide"
 
-Explore transformations in [Chapter 6: Transformations and Congruence](../chapters/transformations/index.md). Learn more about this approach in the [course description](../course-description.md).
+Explore transformations in [Chapter 6: Transformations and Congruence](chapters/06-transformations-congruence/index.md). Learn more about this approach in the [course description](course-description.md).
 
 ### What are some strategies for indirect proofs?
 
@@ -1243,7 +1243,7 @@ Explore transformations in [Chapter 6: Transformations and Congruence](../chapte
 - Not clearly identifying the contradiction
 - Making logical errors in reasoning from assumption
 
-See [Chapter 2: Indirect Proof](../chapters/02-logic-and-proof/index.md#indirect-proof).
+See [Chapter 2: Indirect Proof](chapters/02-logic-and-proof/index.md#indirect-proof).
 
 ### How does coordinate geometry connect to algebra?
 
@@ -1283,7 +1283,7 @@ See [Chapter 2: Indirect Proof](../chapters/02-logic-and-proof/index.md#indirect
 
 **Example:** Proving diagonals of rectangle are congruent becomes calculating two distances and showing they're equal algebraically.
 
-See [Chapter 5: Coordinate Geometry](../chapters/05-coordinate-geometry/index.md) for detailed exploration.
+See [Chapter 5: Coordinate Geometry](chapters/05-coordinate-geometry/index.md) for detailed exploration.
 
 ### What is the relationship between similarity and dilations?
 
@@ -1320,7 +1320,7 @@ $$(x', y') = (a + k(x - a), b + k(y - b))$$
 - Similar triangles in indirect measurement
 - Fractal geometry
 
-Explore this in [Chapter 10: Similarity and Trigonometry](../chapters/10-similarity-trigonometry/index.md).
+Explore this in [Chapter 10: Similarity and Trigonometry](chapters/10-similarity-trigonometry/index.md).
 
 ### How is geometry used in real-world applications?
 
@@ -1410,13 +1410,13 @@ A **cross-section** is the 2D shape formed when a plane "slices" through a 3D so
 - Medical imaging (CT scans, MRI)
 - Engineering analysis
 
-Explore 3D geometry in [Chapter 12: Area and Volume](../chapters/12-area-volume-applications/index.md).
+Explore 3D geometry in [Chapter 12: Area and Volume](chapters/12-area-volume-applications/index.md).
 
 ### How do learning graphs help organize geometric concepts?
 
 **The power of concept networks:**
 
-A **learning graph** is a directed graph showing concepts (nodes) and their prerequisite relationships (edges). For this geometry course, the [learning graph](../learning-graph/index.md) contains 200 concepts with 341 dependency connections.
+A **learning graph** is a directed graph showing concepts (nodes) and their prerequisite relationships (edges). For this geometry course, the [learning graph](learning-graph/index.md) contains 200 concepts with 341 dependency connections.
 
 **Benefits of learning graphs:**
 

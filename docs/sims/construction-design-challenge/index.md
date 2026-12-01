@@ -1,9 +1,9 @@
 ---
 title: Construction Design Challenge
 description: Apply geometric construction techniques to design a symmetric bridge structure.
-image: /sims/construction-design-challenge/construction-design-challenge.png
-og:image: /sims/construction-design-challenge/construction-design-challenge.png
-twitter:image: /sims/construction-design-challenge/construction-design-challenge.png
+image: sims/construction-design-challenge/construction-design-challenge.png
+og:image: sims/construction-design-challenge/construction-design-challenge.png
+twitter:image: sims/construction-design-challenge/construction-design-challenge.png
 social:
    cards: false
 quality_score: 85

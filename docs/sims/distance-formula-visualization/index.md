@@ -1,9 +1,9 @@
 ---
 title: Distance Formula Visualization
 description: Three-panel diagram showing how the Distance Formula derives from the Pythagorean theorem.
-image: /sims/distance-formula-visualization/distance-formula-visualization.png
-og:image: /sims/distance-formula-visualization/distance-formula-visualization.png
-twitter:image: /sims/distance-formula-visualization/distance-formula-visualization.png
+image: sims/distance-formula-visualization/distance-formula-visualization.png
+og:image: sims/distance-formula-visualization/distance-formula-visualization.png
+twitter:image: sims/distance-formula-visualization/distance-formula-visualization.png
 social:
    cards: false
 quality_score: 85

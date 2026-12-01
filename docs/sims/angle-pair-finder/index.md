@@ -1,9 +1,9 @@
 ---
 title: Angle Pair Finder
 description: Interactive tool to find complementary and supplementary angle pairs using a slider.
-image: /sims/angle-pair-finder/angle-pair-finder.png
-og:image: /sims/angle-pair-finder/angle-pair-finder.png
-twitter:image: /sims/angle-pair-finder/angle-pair-finder.png
+image: sims/angle-pair-finder/angle-pair-finder.png
+og:image: sims/angle-pair-finder/angle-pair-finder.png
+twitter:image: sims/angle-pair-finder/angle-pair-finder.png
 social:
    cards: false
 quality_score: 85

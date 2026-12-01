@@ -1,9 +1,9 @@
 ---
 title: SAS Congruence Visualization
 description: Interactive diagram comparing valid SAS congruence with invalid SSA (non-included angle).
-image: /sims/sas-congruence/sas-congruence.png
-og:image: /sims/sas-congruence/sas-congruence.png
-twitter:image: /sims/sas-congruence/sas-congruence.png
+image: sims/sas-congruence/sas-congruence.png
+og:image: sims/sas-congruence/sas-congruence.png
+twitter:image: sims/sas-congruence/sas-congruence.png
 social:
    cards: false
 quality_score: 85

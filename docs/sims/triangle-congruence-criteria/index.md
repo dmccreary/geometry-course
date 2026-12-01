@@ -1,9 +1,9 @@
 ---
 title: Triangle Congruence Criteria
 description: Interactive diagram showing the five triangle congruence criteria (SSS, SAS, ASA, AAS, HL) plus why AAA is not sufficient.
-image: /sims/triangle-congruence-criteria/triangle-congruence-criteria.png
-og:image: /sims/triangle-congruence-criteria/triangle-congruence-criteria.png
-twitter:image: /sims/triangle-congruence-criteria/triangle-congruence-criteria.png
+image: sims/triangle-congruence-criteria/triangle-congruence-criteria.png
+og:image: sims/triangle-congruence-criteria/triangle-congruence-criteria.png
+twitter:image: sims/triangle-congruence-criteria/triangle-congruence-criteria.png
 social:
    cards: false
 quality_score: 85

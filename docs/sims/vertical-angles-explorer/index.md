@@ -1,9 +1,9 @@
 ---
 title: Vertical Angles Explorer
 description: Interactive demonstration where students drag intersecting lines to discover that vertical angles are always congruent.
-image: /sims/vertical-angles-explorer/vertical-angles-explorer.png
-og:image: /sims/vertical-angles-explorer/vertical-angles-explorer.png
-twitter:image: /sims/vertical-angles-explorer/vertical-angles-explorer.png
+image: sims/vertical-angles-explorer/vertical-angles-explorer.png
+og:image: sims/vertical-angles-explorer/vertical-angles-explorer.png
+twitter:image: sims/vertical-angles-explorer/vertical-angles-explorer.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Hinge Theorem Visualization
 description: Interactive diagram showing how included angle size affects opposite side length.
-image: /sims/hinge-theorem/hinge-theorem.png
-og:image: /sims/hinge-theorem/hinge-theorem.png
-twitter:image: /sims/hinge-theorem/hinge-theorem.png
+image: sims/hinge-theorem/hinge-theorem.png
+og:image: sims/hinge-theorem/hinge-theorem.png
+twitter:image: sims/hinge-theorem/hinge-theorem.png
 social:
    cards: false
 quality_score: 85

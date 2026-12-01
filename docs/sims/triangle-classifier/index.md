@@ -1,9 +1,9 @@
 ---
 title: Interactive Triangle Classifier
 description: Drag triangle vertices to create and classify triangles by sides and angles in real-time.
-image: /sims/triangle-classifier/triangle-classifier.png
-og:image: /sims/triangle-classifier/triangle-classifier.png
-twitter:image: /sims/triangle-classifier/triangle-classifier.png
+image: sims/triangle-classifier/triangle-classifier.png
+og:image: sims/triangle-classifier/triangle-classifier.png
+twitter:image: sims/triangle-classifier/triangle-classifier.png
 social:
    cards: false
 quality_score: 90

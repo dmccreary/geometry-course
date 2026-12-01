@@ -1,9 +1,9 @@
 ---
 title: Angle Parts and Notation
 description: Interactive diagram showing the anatomy of an angle with vertex, sides, and proper notation.
-image: /sims/angle-parts-notation/angle-parts-notation.png
-og:image: /sims/angle-parts-notation/angle-parts-notation.png
-twitter:image: /sims/angle-parts-notation/angle-parts-notation.png
+image: sims/angle-parts-notation/angle-parts-notation.png
+og:image: sims/angle-parts-notation/angle-parts-notation.png
+twitter:image: sims/angle-parts-notation/angle-parts-notation.png
 social:
    cards: false
 quality_score: 85

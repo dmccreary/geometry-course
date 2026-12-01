@@ -1,9 +1,9 @@
 ---
 title: Two Types of Perpendicular Constructions
 description: Comparison diagram showing perpendicular through a point ON a line vs FROM a point to a line.
-image: /sims/perpendicular-constructions/perpendicular-constructions.png
-og:image: /sims/perpendicular-constructions/perpendicular-constructions.png
-twitter:image: /sims/perpendicular-constructions/perpendicular-constructions.png
+image: sims/perpendicular-constructions/perpendicular-constructions.png
+og:image: sims/perpendicular-constructions/perpendicular-constructions.png
+twitter:image: sims/perpendicular-constructions/perpendicular-constructions.png
 social:
    cards: false
 quality_score: 85

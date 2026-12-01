@@ -1,9 +1,9 @@
 ---
 title: Complementary Angles Visual
 description: Visual comparison of adjacent and non-adjacent complementary angles that sum to 90 degrees.
-image: /sims/complementary-angles-visual/complementary-angles-visual.png
-og:image: /sims/complementary-angles-visual/complementary-angles-visual.png
-twitter:image: /sims/complementary-angles-visual/complementary-angles-visual.png
+image: sims/complementary-angles-visual/complementary-angles-visual.png
+og:image: sims/complementary-angles-visual/complementary-angles-visual.png
+twitter:image: sims/complementary-angles-visual/complementary-angles-visual.png
 social:
    cards: false
 quality_score: 85

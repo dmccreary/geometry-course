@@ -1,9 +1,9 @@
 ---
 title: Linear Pair Structure
 description: Interactive diagram showing the anatomy of a linear pair with hover annotations.
-image: /sims/linear-pair-structure/linear-pair-structure.png
-og:image: /sims/linear-pair-structure/linear-pair-structure.png
-twitter:image: /sims/linear-pair-structure/linear-pair-structure.png
+image: sims/linear-pair-structure/linear-pair-structure.png
+og:image: sims/linear-pair-structure/linear-pair-structure.png
+twitter:image: sims/linear-pair-structure/linear-pair-structure.png
 social:
    cards: false
 quality_score: 85

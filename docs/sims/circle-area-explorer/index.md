@@ -1,9 +1,9 @@
 ---
 title: Arc Length and Sector Area Calculator
 description: Interactive p5.js MicroSim for arc length and sector area calculator.
-image: /sims/circle-area-explorer/circle-area-explorer.png
-og:image: /sims/circle-area-explorer/circle-area-explorer.png
-twitter:image: /sims/circle-area-explorer/circle-area-explorer.png
+image: sims/circle-area-explorer/circle-area-explorer.png
+og:image: sims/circle-area-explorer/circle-area-explorer.png
+twitter:image: sims/circle-area-explorer/circle-area-explorer.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Coordinate Proof Laboratory
 description: Interactive tool for exploring coordinate geometry proofs with draggable vertices and real-time calculations.
-image: /sims/coordinate-proof-lab/coordinate-proof-lab.png
-og:image: /sims/coordinate-proof-lab/coordinate-proof-lab.png
-twitter:image: /sims/coordinate-proof-lab/coordinate-proof-lab.png
+image: sims/coordinate-proof-lab/coordinate-proof-lab.png
+og:image: sims/coordinate-proof-lab/coordinate-proof-lab.png
+twitter:image: sims/coordinate-proof-lab/coordinate-proof-lab.png
 social:
    cards: false
 quality_score: 85

@@ -2,8 +2,10 @@
 title: Regular Polygon Explorer Quiz
 description: An interactive quiz MicroSim where students test their knowledge of polygon names by creating shapes matching given prompts.
 quality_score: 70
-image: /sims/regular-polygon-explorer-quiz/regular-polygon-explorer-quiz.png
-og:image: /sims/regular-polygon-explorer-quiz/regular-polygon-explorer-quiz.png
+image: sims/regular-polygon-explorer-quiz/regular-polygon-explorer-quiz.png
+og:image: sims/regular-polygon-explorer-quiz/regular-polygon-explorer-quiz.png
+social:
+   cards: false
 ---
 
 # Regular Polygon Explorer Quiz

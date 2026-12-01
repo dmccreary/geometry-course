@@ -1,9 +1,9 @@
 ---
 title: Peano-Gosper Fractal
 description: An interactive MicroSim demonstrating the Peano-Gosper curve (Gosper curve or flowsnake) with adjustable recursion depth and size controls.
-image: /sims/peano-gosper-fractal/peano-gosper-fractal.png
-og:image: /sims/peano-gosper-fractal/peano-gosper-fractal.png
-twitter:image: /sims/peano-gosper-fractal/peano-gosper-fractal.png
+image: sims/peano-gosper-fractal/peano-gosper-fractal.png
+og:image: sims/peano-gosper-fractal/peano-gosper-fractal.png
+twitter:image: sims/peano-gosper-fractal/peano-gosper-fractal.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Line-Circle Intersection Cases
 description: Interactive p5.js MicroSim for line-circle intersection cases.
-image: /sims/line-circle-intersection/line-circle-intersection.png
-og:image: /sims/line-circle-intersection/line-circle-intersection.png
-twitter:image: /sims/line-circle-intersection/line-circle-intersection.png
+image: sims/line-circle-intersection/line-circle-intersection.png
+og:image: sims/line-circle-intersection/line-circle-intersection.png
+twitter:image: sims/line-circle-intersection/line-circle-intersection.png
 social:
    cards: false
 quality_score: 0

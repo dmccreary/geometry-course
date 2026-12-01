@@ -1,9 +1,9 @@
 ---
 title: Circle Equation Interactive Grapher
 description: Interactive p5.js MicroSim for circle equation interactive grapher.
-image: /sims/circle-equation-grapher/circle-equation-grapher.png
-og:image: /sims/circle-equation-grapher/circle-equation-grapher.png
-twitter:image: /sims/circle-equation-grapher/circle-equation-grapher.png
+image: sims/circle-equation-grapher/circle-equation-grapher.png
+og:image: sims/circle-equation-grapher/circle-equation-grapher.png
+twitter:image: sims/circle-equation-grapher/circle-equation-grapher.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Coordinate Plane and Quadrants
 description: Interactive diagram showing the coordinate plane with axes, origin, quadrants, and sample points.
-image: /sims/coordinate-plane-quadrants/coordinate-plane-quadrants.png
-og:image: /sims/coordinate-plane-quadrants/coordinate-plane-quadrants.png
-twitter:image: /sims/coordinate-plane-quadrants/coordinate-plane-quadrants.png
+image: sims/coordinate-plane-quadrants/coordinate-plane-quadrants.png
+og:image: sims/coordinate-plane-quadrants/coordinate-plane-quadrants.png
+twitter:image: sims/coordinate-plane-quadrants/coordinate-plane-quadrants.png
 social:
    cards: false
 quality_score: 85

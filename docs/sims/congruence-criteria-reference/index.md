@@ -1,9 +1,9 @@
 ---
 title: Triangle Congruence Criteria Reference
 description: Complete visual reference for all five valid triangle congruence criteria plus two invalid cases.
-image: /sims/congruence-criteria-reference/congruence-criteria-reference.png
-og:image: /sims/congruence-criteria-reference/congruence-criteria-reference.png
-twitter:image: /sims/congruence-criteria-reference/congruence-criteria-reference.png
+image: sims/congruence-criteria-reference/congruence-criteria-reference.png
+og:image: sims/congruence-criteria-reference/congruence-criteria-reference.png
+twitter:image: sims/congruence-criteria-reference/congruence-criteria-reference.png
 social:
    cards: false
 quality_score: 90

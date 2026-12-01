@@ -1,9 +1,9 @@
 ---
 title: Angle Bisector
 description: Interactive diagram showing how an angle bisector divides an angle into two congruent parts.
-image: /sims/angle-bisector/angle-bisector.png
-og:image: /sims/angle-bisector/angle-bisector.png
-twitter:image: /sims/angle-bisector/angle-bisector.png
+image: sims/angle-bisector/angle-bisector.png
+og:image: sims/angle-bisector/angle-bisector.png
+twitter:image: sims/angle-bisector/angle-bisector.png
 social:
    cards: false
 quality_score: 85

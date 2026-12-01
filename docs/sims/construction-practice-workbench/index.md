@@ -1,9 +1,9 @@
 ---
 title: Construction Practice Workbench
 description: Comprehensive practice environment for all geometric construction techniques.
-image: /sims/construction-practice-workbench/construction-practice-workbench.png
-og:image: /sims/construction-practice-workbench/construction-practice-workbench.png
-twitter:image: /sims/construction-practice-workbench/construction-practice-workbench.png
+image: sims/construction-practice-workbench/construction-practice-workbench.png
+og:image: sims/construction-practice-workbench/construction-practice-workbench.png
+twitter:image: sims/construction-practice-workbench/construction-practice-workbench.png
 social:
    cards: false
 quality_score: 85

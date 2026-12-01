@@ -1,9 +1,9 @@
 ---
 title: Circle-Circle Intersection Cases
 description: Interactive p5.js MicroSim for circle-circle intersection cases.
-image: /sims/circle-circle-intersection/circle-circle-intersection.png
-og:image: /sims/circle-circle-intersection/circle-circle-intersection.png
-twitter:image: /sims/circle-circle-intersection/circle-circle-intersection.png
+image: sims/circle-circle-intersection/circle-circle-intersection.png
+og:image: sims/circle-circle-intersection/circle-circle-intersection.png
+twitter:image: sims/circle-circle-intersection/circle-circle-intersection.png
 social:
    cards: false
 quality_score: 0

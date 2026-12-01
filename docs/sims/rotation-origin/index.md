@@ -1,9 +1,9 @@
 ---
 title: Rotation Around Origin
 description: Interactive diagram showing rotations at 90°, 180°, 270°, and 45° around the origin.
-image: /sims/rotation-origin/rotation-origin.png
-og:image: /sims/rotation-origin/rotation-origin.png
-twitter:image: /sims/rotation-origin/rotation-origin.png
+image: sims/rotation-origin/rotation-origin.png
+og:image: sims/rotation-origin/rotation-origin.png
+twitter:image: sims/rotation-origin/rotation-origin.png
 social:
    cards: false
 quality_score: 85

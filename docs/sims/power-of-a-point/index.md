@@ -1,9 +1,9 @@
 ---
 title: Power of a Point Visualization
 description: Interactive p5.js MicroSim for power of a point visualization.
-image: /sims/power-of-a-point/power-of-a-point.png
-og:image: /sims/power-of-a-point/power-of-a-point.png
-twitter:image: /sims/power-of-a-point/power-of-a-point.png
+image: sims/power-of-a-point/power-of-a-point.png
+og:image: sims/power-of-a-point/power-of-a-point.png
+twitter:image: sims/power-of-a-point/power-of-a-point.png
 social:
    cards: false
 quality_score: 0

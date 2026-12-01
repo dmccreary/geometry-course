@@ -2,8 +2,10 @@
 title: Points and Lines Explorer
 description: An interactive MicroSim for creating, moving, and connecting geometric points to form lines, demonstrating that two points determine a unique line.
 quality_score: 75
-image: /sims/point-line-explorer/point-line-explorer.png
-og:image: /sims/point-line-explorer/point-line-explorer.png
+image: sims/point-line-explorer/point-line-explorer.png
+og:image: sims/point-line-explorer/point-line-explorer.png
+social:
+   cards: false
 ---
 
 # Points and Lines Explorer

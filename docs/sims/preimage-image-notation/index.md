@@ -1,9 +1,9 @@
 ---
 title: Pre-Image and Image Notation
 description: Diagram introducing pre-image, image, and prime notation for geometric transformations.
-image: /sims/preimage-image-notation/preimage-image-notation.png
-og:image: /sims/preimage-image-notation/preimage-image-notation.png
-twitter:image: /sims/preimage-image-notation/preimage-image-notation.png
+image: sims/preimage-image-notation/preimage-image-notation.png
+og:image: sims/preimage-image-notation/preimage-image-notation.png
+twitter:image: sims/preimage-image-notation/preimage-image-notation.png
 social:
    cards: false
 quality_score: 85

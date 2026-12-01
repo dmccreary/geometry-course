@@ -1,9 +1,9 @@
 ---
 title: Arc Types
 description: Interactive p5.js MicroSim for arc types.
-image: /sims/arc-types-explorer/arc-types-explorer.png
-og:image: /sims/arc-types-explorer/arc-types-explorer.png
-twitter:image: /sims/arc-types-explorer/arc-types-explorer.png
+image: sims/arc-types-explorer/arc-types-explorer.png
+og:image: sims/arc-types-explorer/arc-types-explorer.png
+twitter:image: sims/arc-types-explorer/arc-types-explorer.png
 social:
    cards: false
 quality_score: 0

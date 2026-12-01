@@ -1,9 +1,9 @@
 ---
 title: SSS Congruence Visualization
 description: Interactive diagram showing how three congruent sides determine triangle congruence through rigid motion.
-image: /sims/sss-congruence/sss-congruence.png
-og:image: /sims/sss-congruence/sss-congruence.png
-twitter:image: /sims/sss-congruence/sss-congruence.png
+image: sims/sss-congruence/sss-congruence.png
+og:image: sims/sss-congruence/sss-congruence.png
+twitter:image: sims/sss-congruence/sss-congruence.png
 social:
    cards: false
 quality_score: 85

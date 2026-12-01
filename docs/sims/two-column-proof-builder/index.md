@@ -1,9 +1,9 @@
 ---
 title: Two-Column Proof Builder
 description: Interactive proof builder where students click to fill in statements and reasons for the Vertical Angles Theorem.
-image: /sims/two-column-proof-builder/two-column-proof-builder.png
-og:image: /sims/two-column-proof-builder/two-column-proof-builder.png
-twitter:image: /sims/two-column-proof-builder/two-column-proof-builder.png
+image: sims/two-column-proof-builder/two-column-proof-builder.png
+og:image: sims/two-column-proof-builder/two-column-proof-builder.png
+twitter:image: sims/two-column-proof-builder/two-column-proof-builder.png
 social:
    cards: false
 quality_score: 85

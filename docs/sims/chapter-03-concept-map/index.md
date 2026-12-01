@@ -1,9 +1,9 @@
 ---
 title: Chapter 03 Concept Map
 description: Interactive concept map showing the relationships between all 14 angle concepts in Chapter 03.
-image: /sims/chapter-03-concept-map/chapter-03-concept-map.png
-og:image: /sims/chapter-03-concept-map/chapter-03-concept-map.png
-twitter:image: /sims/chapter-03-concept-map/chapter-03-concept-map.png
+image: sims/chapter-03-concept-map/chapter-03-concept-map.png
+og:image: sims/chapter-03-concept-map/chapter-03-concept-map.png
+twitter:image: sims/chapter-03-concept-map/chapter-03-concept-map.png
 social:
    cards: false
 quality_score: 85

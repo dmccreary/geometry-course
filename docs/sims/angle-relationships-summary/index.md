@@ -1,9 +1,9 @@
 ---
 title: Angle Relationships Summary
 description: Visual summary chart showing all four angle relationships formed when parallel lines are cut by a transversal.
-image: /sims/angle-relationships-summary/angle-relationships-summary.png
-og:image: /sims/angle-relationships-summary/angle-relationships-summary.png
-twitter:image: /sims/angle-relationships-summary/angle-relationships-summary.png
+image: sims/angle-relationships-summary/angle-relationships-summary.png
+og:image: sims/angle-relationships-summary/angle-relationships-summary.png
+twitter:image: sims/angle-relationships-summary/angle-relationships-summary.png
 social:
    cards: false
 quality_score: 85

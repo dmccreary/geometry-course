@@ -1,9 +1,9 @@
 ---
 title: Chords in a Circle
 description: Interactive p5.js MicroSim for chords in a circle.
-image: /sims/chords-in-circle/chords-in-circle.png
-og:image: /sims/chords-in-circle/chords-in-circle.png
-twitter:image: /sims/chords-in-circle/chords-in-circle.png
+image: sims/chords-in-circle/chords-in-circle.png
+og:image: sims/chords-in-circle/chords-in-circle.png
+twitter:image: sims/chords-in-circle/chords-in-circle.png
 social:
    cards: false
 quality_score: 0

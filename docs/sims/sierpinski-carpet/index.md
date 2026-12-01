@@ -1,9 +1,9 @@
 ---
 title: Sierpinski Carpet
 description: An interactive MicroSim demonstrating the Sierpinski carpet fractal with adjustable recursion depth and size controls.
-image: /sims/sierpinski-carpet/sierpinski-carpet.png
-og:image: /sims/sierpinski-carpet/sierpinski-carpet.png
-twitter:image: /sims/sierpinski-carpet/sierpinski-carpet.png
+image: sims/sierpinski-carpet/sierpinski-carpet.png
+og:image: sims/sierpinski-carpet/sierpinski-carpet.png
+twitter:image: sims/sierpinski-carpet/sierpinski-carpet.png
 social:
    cards: false
 ---

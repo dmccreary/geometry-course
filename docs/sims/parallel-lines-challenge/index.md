@@ -1,9 +1,9 @@
 ---
 title: Parallel Lines Construction Challenge
 description: Interactive practice for constructing parallel lines using the corresponding angles method.
-image: /sims/parallel-lines-challenge/parallel-lines-challenge.png
-og:image: /sims/parallel-lines-challenge/parallel-lines-challenge.png
-twitter:image: /sims/parallel-lines-challenge/parallel-lines-challenge.png
+image: sims/parallel-lines-challenge/parallel-lines-challenge.png
+og:image: sims/parallel-lines-challenge/parallel-lines-challenge.png
+twitter:image: sims/parallel-lines-challenge/parallel-lines-challenge.png
 social:
    cards: false
 quality_score: 85

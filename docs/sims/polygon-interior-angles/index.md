@@ -1,9 +1,9 @@
 ---
 title: Polygon Interior Angles Explorer
 description: Interactive visualization of polygon interior angles showing the triangulation method and angle formulas.
-image: /sims/polygon-interior-angles/polygon-interior-angles.png
-og:image: /sims/polygon-interior-angles/polygon-interior-angles.png
-twitter:image: /sims/polygon-interior-angles/polygon-interior-angles.png
+image: sims/polygon-interior-angles/polygon-interior-angles.png
+og:image: sims/polygon-interior-angles/polygon-interior-angles.png
+twitter:image: sims/polygon-interior-angles/polygon-interior-angles.png
 social:
    cards: false
 ---

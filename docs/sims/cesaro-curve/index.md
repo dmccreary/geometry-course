@@ -1,9 +1,9 @@
 ---
 title: Cesaro Curve
 description: An interactive MicroSim demonstrating the Cesaro curve fractal (torn square) with adjustable recursion depth and size controls.
-image: /sims/cesaro-curve/cesaro-curve.png
-og:image: /sims/cesaro-curve/cesaro-curve.png
-twitter:image: /sims/cesaro-curve/cesaro-curve.png
+image: sims/cesaro-curve/cesaro-curve.png
+og:image: sims/cesaro-curve/cesaro-curve.png
+twitter:image: sims/cesaro-curve/cesaro-curve.png
 social:
    cards: false
 ---

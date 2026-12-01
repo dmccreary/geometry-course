@@ -1,9 +1,9 @@
 ---
 title: Copy a Segment Construction
 description: Step-by-step interactive tutorial for copying a line segment using compass and straightedge.
-image: /sims/copy-segment/copy-segment.png
-og:image: /sims/copy-segment/copy-segment.png
-twitter:image: /sims/copy-segment/copy-segment.png
+image: sims/copy-segment/copy-segment.png
+og:image: sims/copy-segment/copy-segment.png
+twitter:image: sims/copy-segment/copy-segment.png
 social:
    cards: false
 quality_score: 85

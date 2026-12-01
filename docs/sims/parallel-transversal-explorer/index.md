@@ -1,9 +1,9 @@
 ---
 title: Parallel Lines & Transversal Explorer
 description: Interactive exploration of angle relationships when parallel lines are cut by a transversal.
-image: /sims/parallel-transversal-explorer/parallel-transversal-explorer.png
-og:image: /sims/parallel-transversal-explorer/parallel-transversal-explorer.png
-twitter:image: /sims/parallel-transversal-explorer/parallel-transversal-explorer.png
+image: sims/parallel-transversal-explorer/parallel-transversal-explorer.png
+og:image: sims/parallel-transversal-explorer/parallel-transversal-explorer.png
+twitter:image: sims/parallel-transversal-explorer/parallel-transversal-explorer.png
 social:
    cards: false
 quality_score: 85

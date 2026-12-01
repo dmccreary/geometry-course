@@ -1,9 +1,9 @@
 ---
 title: Centroid Explorer
 description: Interactive visualization of the centroid, medians, and the 2:1 ratio property in triangles.
-image: /sims/centroid-explorer/centroid-explorer.png
-og:image: /sims/centroid-explorer/centroid-explorer.png
-twitter:image: /sims/centroid-explorer/centroid-explorer.png
+image: sims/centroid-explorer/centroid-explorer.png
+og:image: sims/centroid-explorer/centroid-explorer.png
+twitter:image: sims/centroid-explorer/centroid-explorer.png
 social:
    cards: false
 ---

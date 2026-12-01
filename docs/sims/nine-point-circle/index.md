@@ -1,9 +1,9 @@
 ---
 title: Nine-Point Circle
 description: Interactive visualization of the nine-point circle showing all nine special points it passes through.
-image: /sims/nine-point-circle/nine-point-circle.png
-og:image: /sims/nine-point-circle/nine-point-circle.png
-twitter:image: /sims/nine-point-circle/nine-point-circle.png
+image: sims/nine-point-circle/nine-point-circle.png
+og:image: sims/nine-point-circle/nine-point-circle.png
+twitter:image: sims/nine-point-circle/nine-point-circle.png
 social:
    cards: false
 ---

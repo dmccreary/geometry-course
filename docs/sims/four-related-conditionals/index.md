@@ -2,9 +2,9 @@
 title: Four Related Conditional Statements
 description: An interactive diagram showing the four related conditional statements (Original, Converse, Inverse, Contrapositive) and their logical relationships.
 quality_score: 90
-image: /sims/four-related-conditionals/four-related-conditionals.png
-og:image: /sims/four-related-conditionals/four-related-conditionals.png
-twitter:image: /sims/four-related-conditionals/four-related-conditionals.png
+image: sims/four-related-conditionals/four-related-conditionals.png
+og:image: sims/four-related-conditionals/four-related-conditionals.png
+twitter:image: sims/four-related-conditionals/four-related-conditionals.png
 social:
    cards: false
 ---

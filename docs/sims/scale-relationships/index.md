@@ -1,9 +1,9 @@
 ---
 title: Scale Relationships
 description: Interactive p5.js MicroSim for scale relationships.
-image: /sims/scale-relationships/scale-relationships.png
-og:image: /sims/scale-relationships/scale-relationships.png
-twitter:image: /sims/scale-relationships/scale-relationships.png
+image: sims/scale-relationships/scale-relationships.png
+og:image: sims/scale-relationships/scale-relationships.png
+twitter:image: sims/scale-relationships/scale-relationships.png
 social:
    cards: false
 quality_score: 0

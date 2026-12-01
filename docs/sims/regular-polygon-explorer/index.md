@@ -2,8 +2,10 @@
 title: Regular Polygon Explorer
 description: An interactive MicroSim for exploring regular polygons by adjusting the number of sides, demonstrating how polygons approach circles as sides increase.
 quality_score: 70
-image: /sims/regular-polygon-explorer/regular-polygon-explorer.png
-og:image: /sims/regular-polygon-explorer/regular-polygon-explorer.png
+image: sims/regular-polygon-explorer/regular-polygon-explorer.png
+og:image: sims/regular-polygon-explorer/regular-polygon-explorer.png
+social:
+   cards: false
 ---
 
 # Regular Polygon Explorer

@@ -1,9 +1,9 @@
 ---
 title: Midpoint Formula Visualization
 description: Two-panel diagram showing how to find the midpoint between two points using the averaging concept.
-image: /sims/midpoint-formula-visualization/midpoint-formula-visualization.png
-og:image: /sims/midpoint-formula-visualization/midpoint-formula-visualization.png
-twitter:image: /sims/midpoint-formula-visualization/midpoint-formula-visualization.png
+image: sims/midpoint-formula-visualization/midpoint-formula-visualization.png
+og:image: sims/midpoint-formula-visualization/midpoint-formula-visualization.png
+twitter:image: sims/midpoint-formula-visualization/midpoint-formula-visualization.png
 social:
    cards: false
 quality_score: 85

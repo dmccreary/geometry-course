@@ -1,9 +1,9 @@
 ---
 title: Incircle Explorer
 description: Interactive visualization of the incenter, angle bisectors, and incircle in triangles.
-image: /sims/incircle-explorer/incircle-explorer.png
-og:image: /sims/incircle-explorer/incircle-explorer.png
-twitter:image: /sims/incircle-explorer/incircle-explorer.png
+image: sims/incircle-explorer/incircle-explorer.png
+og:image: sims/incircle-explorer/incircle-explorer.png
+twitter:image: sims/incircle-explorer/incircle-explorer.png
 social:
    cards: false
 ---

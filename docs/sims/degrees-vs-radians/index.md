@@ -2,8 +2,10 @@
 title: Degrees vs Radians
 description: An interactive MicroSim comparing degrees and radians, showing how 2π radians equals 360 degrees through visual representation.
 quality_score: 55
-image: /sims/degrees-vs-radians/degrees-vs-radians.png
-og:image: /sims/degrees-vs-radians/degrees-vs-radians.png
+image: sims/degrees-vs-radians/degrees-vs-radians.png
+og:image: sims/degrees-vs-radians/degrees-vs-radians.png
+social:
+   cards: false
 ---
 
 # Degrees vs Radians

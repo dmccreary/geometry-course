@@ -1,9 +1,9 @@
 ---
 title: Angles in the Real World
 description: Interactive infographic showing six categories of real-world angle applications.
-image: /sims/angles-real-world/angles-real-world.png
-og:image: /sims/angles-real-world/angles-real-world.png
-twitter:image: /sims/angles-real-world/angles-real-world.png
+image: sims/angles-real-world/angles-real-world.png
+og:image: sims/angles-real-world/angles-real-world.png
+twitter:image: sims/angles-real-world/angles-real-world.png
 social:
    cards: false
 quality_score: 85

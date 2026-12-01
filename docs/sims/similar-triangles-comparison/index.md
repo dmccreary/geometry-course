@@ -1,9 +1,9 @@
 ---
 title: Similar Triangles Comparison
 description: Interactive visualization comparing two similar triangles with adjustable scale factor.
-image: /sims/similar-triangles-comparison/similar-triangles-comparison.png
-og:image: /sims/similar-triangles-comparison/similar-triangles-comparison.png
-twitter:image: /sims/similar-triangles-comparison/similar-triangles-comparison.png
+image: sims/similar-triangles-comparison/similar-triangles-comparison.png
+og:image: sims/similar-triangles-comparison/similar-triangles-comparison.png
+twitter:image: sims/similar-triangles-comparison/similar-triangles-comparison.png
 social:
    cards: false
 ---

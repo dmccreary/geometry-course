@@ -1,9 +1,9 @@
 ---
 title: Inscribed Quadrilateral Angle Sums
 description: Interactive p5.js MicroSim for inscribed quadrilateral angle sums.
-image: /sims/inscribed-quadrilateral-angles/inscribed-quadrilateral-angles.png
-og:image: /sims/inscribed-quadrilateral-angles/inscribed-quadrilateral-angles.png
-twitter:image: /sims/inscribed-quadrilateral-angles/inscribed-quadrilateral-angles.png
+image: sims/inscribed-quadrilateral-angles/inscribed-quadrilateral-angles.png
+og:image: sims/inscribed-quadrilateral-angles/inscribed-quadrilateral-angles.png
+twitter:image: sims/inscribed-quadrilateral-angles/inscribed-quadrilateral-angles.png
 social:
    cards: false
 quality_score: 0

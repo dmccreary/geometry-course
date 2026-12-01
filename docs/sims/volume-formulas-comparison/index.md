@@ -1,9 +1,9 @@
 ---
 title: Volume Formulas Comparison
 description: Interactive p5.js MicroSim for volume formulas comparison.
-image: /sims/volume-formulas-comparison/volume-formulas-comparison.png
-og:image: /sims/volume-formulas-comparison/volume-formulas-comparison.png
-twitter:image: /sims/volume-formulas-comparison/volume-formulas-comparison.png
+image: sims/volume-formulas-comparison/volume-formulas-comparison.png
+og:image: sims/volume-formulas-comparison/volume-formulas-comparison.png
+twitter:image: sims/volume-formulas-comparison/volume-formulas-comparison.png
 social:
    cards: false
 quality_score: 0

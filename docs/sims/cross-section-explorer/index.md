@@ -1,9 +1,9 @@
 ---
 title: Cross-Section Explorer
 description: Slide a horizontal plane through six solids to see the shape and area of each cross-section and how the area changes with height.
-image: /sims/cross-section-explorer/cross-section-explorer.png
-og:image: /sims/cross-section-explorer/cross-section-explorer.png
-twitter:image: /sims/cross-section-explorer/cross-section-explorer.png
+image: sims/cross-section-explorer/cross-section-explorer.png
+og:image: sims/cross-section-explorer/cross-section-explorer.png
+twitter:image: sims/cross-section-explorer/cross-section-explorer.png
 social:
    cards: false
 quality_score: 0

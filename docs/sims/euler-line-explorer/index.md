@@ -1,9 +1,9 @@
 ---
 title: Euler Line Explorer
 description: Interactive visualization of the Euler line connecting centroid, circumcenter, and orthocenter.
-image: /sims/euler-line-explorer/euler-line-explorer.png
-og:image: /sims/euler-line-explorer/euler-line-explorer.png
-twitter:image: /sims/euler-line-explorer/euler-line-explorer.png
+image: sims/euler-line-explorer/euler-line-explorer.png
+og:image: sims/euler-line-explorer/euler-line-explorer.png
+twitter:image: sims/euler-line-explorer/euler-line-explorer.png
 social:
    cards: false
 ---

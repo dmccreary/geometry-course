@@ -1,9 +1,9 @@
 ---
 title: Secants and Tangents
 description: Interactive p5.js MicroSim for secants and tangents.
-image: /sims/secants-and-tangents/secants-and-tangents.png
-og:image: /sims/secants-and-tangents/secants-and-tangents.png
-twitter:image: /sims/secants-and-tangents/secants-and-tangents.png
+image: sims/secants-and-tangents/secants-and-tangents.png
+og:image: sims/secants-and-tangents/secants-and-tangents.png
+twitter:image: sims/secants-and-tangents/secants-and-tangents.png
 social:
    cards: false
 quality_score: 0

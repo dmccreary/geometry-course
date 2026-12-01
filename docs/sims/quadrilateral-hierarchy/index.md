@@ -1,9 +1,9 @@
 ---
 title: Quadrilateral Family Hierarchy
 description: Interactive visualization showing the classification hierarchy of quadrilaterals from general to specific types.
-image: /sims/quadrilateral-hierarchy/quadrilateral-hierarchy.png
-og:image: /sims/quadrilateral-hierarchy/quadrilateral-hierarchy.png
-twitter:image: /sims/quadrilateral-hierarchy/quadrilateral-hierarchy.png
+image: sims/quadrilateral-hierarchy/quadrilateral-hierarchy.png
+og:image: sims/quadrilateral-hierarchy/quadrilateral-hierarchy.png
+twitter:image: sims/quadrilateral-hierarchy/quadrilateral-hierarchy.png
 social:
    cards: false
 ---

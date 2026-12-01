@@ -1,9 +1,9 @@
 ---
 title: Cavalieri's Principle Demonstration
 description: Compare a right solid with an oblique solid that has the same base and height, move a cutting plane through both, and see why their volumes are equal.
-image: /sims/cavalieris-principle-demonstration/cavalieris-principle-demonstration.png
-og:image: /sims/cavalieris-principle-demonstration/cavalieris-principle-demonstration.png
-twitter:image: /sims/cavalieris-principle-demonstration/cavalieris-principle-demonstration.png
+image: sims/cavalieris-principle-demonstration/cavalieris-principle-demonstration.png
+og:image: sims/cavalieris-principle-demonstration/cavalieris-principle-demonstration.png
+twitter:image: sims/cavalieris-principle-demonstration/cavalieris-principle-demonstration.png
 social:
    cards: false
 quality_score: 0

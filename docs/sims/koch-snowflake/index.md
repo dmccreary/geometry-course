@@ -1,9 +1,9 @@
 ---
 title: Koch Snowflake
 description: An interactive MicroSim demonstrating the Koch snowflake fractal with adjustable recursion depth and size controls.
-image: /sims/koch-snowflake/koch-snowflake.png
-og:image: /sims/koch-snowflake/koch-snowflake.png
-twitter:image: /sims/koch-snowflake/koch-snowflake.png
+image: sims/koch-snowflake/koch-snowflake.png
+og:image: sims/koch-snowflake/koch-snowflake.png
+twitter:image: sims/koch-snowflake/koch-snowflake.png
 social:
    cards: false
 ---

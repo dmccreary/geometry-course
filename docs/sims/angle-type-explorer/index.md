@@ -2,8 +2,10 @@
 title: Angle Type Explorer
 description: An interactive MicroSim that allows students to classify angles as acute, right, obtuse, or straight by adjusting a slider.
 quality_score: 75
-image: /sims/angle-type-explorer/angle-type-explorer.png
-og:image: /sims/angle-type-explorer/angle-type-explorer.png
+image: sims/angle-type-explorer/angle-type-explorer.png
+og:image: sims/angle-type-explorer/angle-type-explorer.png
+social:
+   cards: false
 ---
 
 # Angle Type Explorer

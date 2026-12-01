@@ -1,9 +1,9 @@
 ---
 title: Perpendicular Lines with Negative Reciprocal Slopes
 description: Three examples showing perpendicular lines and the negative reciprocal slope relationship.
-image: /sims/perpendicular-lines-slopes/perpendicular-lines-slopes.png
-og:image: /sims/perpendicular-lines-slopes/perpendicular-lines-slopes.png
-twitter:image: /sims/perpendicular-lines-slopes/perpendicular-lines-slopes.png
+image: sims/perpendicular-lines-slopes/perpendicular-lines-slopes.png
+og:image: sims/perpendicular-lines-slopes/perpendicular-lines-slopes.png
+twitter:image: sims/perpendicular-lines-slopes/perpendicular-lines-slopes.png
 social:
    cards: false
 quality_score: 85

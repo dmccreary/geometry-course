@@ -280,6 +280,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/geowise.png
@@ -302,7 +304,24 @@ theme:
 plugins:
   - search
   - social
-  - social_override
+
+# MkDocs-only guard: warns on `mkdocs serve` because this book is built and
+# deployed with Zensical, which doesn't rewrite relative <iframe src> paths
+# the way MkDocs does (or doesn't -- see hooks/mkdocs_serve_warning.py).
+# Zensical does not run `hooks:` at all, so this is a no-op there.
+hooks:
+  - hooks/mkdocs_serve_warning.py
+
+# Scratch/auto-generated files that are real files in the repo (useful to
+# the author) but not meant to be built as site pages.
+exclude_docs: |
+  **/TODO.md
+  **/TODO.txt
+  **/*image-prompt*.md
+  **/*image-prompts*.md
+  **/*cover-prompt*.md
+  **/*cover-image-prompt*.md
+
 markdown_extensions:
   - md_in_html
   - attr_list

@@ -1,9 +1,9 @@
 ---
 title: Congruent Triangles with Corresponding Parts
 description: Interactive diagram showing congruent triangles and their corresponding sides and angles.
-image: /sims/congruent-triangles-parts/congruent-triangles-parts.png
-og:image: /sims/congruent-triangles-parts/congruent-triangles-parts.png
-twitter:image: /sims/congruent-triangles-parts/congruent-triangles-parts.png
+image: sims/congruent-triangles-parts/congruent-triangles-parts.png
+og:image: sims/congruent-triangles-parts/congruent-triangles-parts.png
+twitter:image: sims/congruent-triangles-parts/congruent-triangles-parts.png
 social:
    cards: false
 quality_score: 85

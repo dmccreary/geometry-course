@@ -1,9 +1,9 @@
 ---
 title: Four Triangle Centers
 description: Interactive comparison of all four classical triangle centers - centroid, circumcenter, orthocenter, and incenter.
-image: /sims/triangle-centers-comparison/triangle-centers-comparison.png
-og:image: /sims/triangle-centers-comparison/triangle-centers-comparison.png
-twitter:image: /sims/triangle-centers-comparison/triangle-centers-comparison.png
+image: sims/triangle-centers-comparison/triangle-centers-comparison.png
+og:image: sims/triangle-centers-comparison/triangle-centers-comparison.png
+twitter:image: sims/triangle-centers-comparison/triangle-centers-comparison.png
 social:
    cards: false
 ---

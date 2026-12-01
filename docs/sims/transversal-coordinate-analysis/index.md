@@ -1,9 +1,9 @@
 ---
 title: Transversal Coordinate Analysis
 description: Analyze transversal-parallel line configurations using coordinate geometry and verify angle relationships.
-image: /sims/transversal-coordinate-analysis/transversal-coordinate-analysis.png
-og:image: /sims/transversal-coordinate-analysis/transversal-coordinate-analysis.png
-twitter:image: /sims/transversal-coordinate-analysis/transversal-coordinate-analysis.png
+image: sims/transversal-coordinate-analysis/transversal-coordinate-analysis.png
+og:image: sims/transversal-coordinate-analysis/transversal-coordinate-analysis.png
+twitter:image: sims/transversal-coordinate-analysis/transversal-coordinate-analysis.png
 social:
    cards: false
 quality_score: 85

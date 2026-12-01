@@ -1,9 +1,9 @@
 ---
 title: Right Angles in Real-World Contexts
 description: Interactive 2x2 grid showing right angles in everyday objects like books, street intersections, picture frames, and geometric notation.
-image: /sims/right-angle-contexts/right-angle-contexts.png
-og:image: /sims/right-angle-contexts/right-angle-contexts.png
-twitter:image: /sims/right-angle-contexts/right-angle-contexts.png
+image: sims/right-angle-contexts/right-angle-contexts.png
+og:image: sims/right-angle-contexts/right-angle-contexts.png
+twitter:image: sims/right-angle-contexts/right-angle-contexts.png
 social:
    cards: false
 quality_score: 85

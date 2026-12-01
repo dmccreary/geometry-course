@@ -2,8 +2,10 @@
 title: Geometry Word Cloud
 description: A word cloud visualization of key geometry concepts weighted by their importance and frequency in the curriculum.
 quality_score: 35
-image: /sims/word-cloud/word-cloud.png
-og:image: /sims/word-cloud/word-cloud.png
+image: sims/word-cloud/word-cloud.png
+og:image: sims/word-cloud/word-cloud.png
+social:
+   cards: false
 ---
 
 # Geometry Word Cloud

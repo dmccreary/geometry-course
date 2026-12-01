@@ -1,9 +1,9 @@
 ---
 title: Slope-Intercept Form Visualization
 description: Two-panel diagram showing how slope and y-intercept determine a line in slope-intercept form y = mx + b.
-image: /sims/slope-intercept-form/slope-intercept-form.png
-og:image: /sims/slope-intercept-form/slope-intercept-form.png
-twitter:image: /sims/slope-intercept-form/slope-intercept-form.png
+image: sims/slope-intercept-form/slope-intercept-form.png
+og:image: sims/slope-intercept-form/slope-intercept-form.png
+twitter:image: sims/slope-intercept-form/slope-intercept-form.png
 social:
    cards: false
 quality_score: 85

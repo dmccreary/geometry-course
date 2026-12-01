@@ -1,9 +1,9 @@
 ---
 title: Indirect Proof Explorer
 description: Step through the four stages of proof by contradiction with multiple geometry examples.
-image: /sims/indirect-proof-explorer/indirect-proof-explorer.png
-og:image: /sims/indirect-proof-explorer/indirect-proof-explorer.png
-twitter:image: /sims/indirect-proof-explorer/indirect-proof-explorer.png
+image: sims/indirect-proof-explorer/indirect-proof-explorer.png
+og:image: sims/indirect-proof-explorer/indirect-proof-explorer.png
+twitter:image: sims/indirect-proof-explorer/indirect-proof-explorer.png
 social:
    cards: false
 quality_score: 85

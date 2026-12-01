@@ -1,9 +1,9 @@
 ---
 title: Parts of a Circle
 description: Interactive p5.js MicroSim for parts of a circle.
-image: /sims/circle-parts-explorer/circle-parts-explorer.png
-og:image: /sims/circle-parts-explorer/circle-parts-explorer.png
-twitter:image: /sims/circle-parts-explorer/circle-parts-explorer.png
+image: sims/circle-parts-explorer/circle-parts-explorer.png
+og:image: sims/circle-parts-explorer/circle-parts-explorer.png
+twitter:image: sims/circle-parts-explorer/circle-parts-explorer.png
 social:
    cards: false
 quality_score: 0

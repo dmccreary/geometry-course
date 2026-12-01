@@ -1,9 +1,9 @@
 ---
 title: Parallel Lines Construction
 description: Step-by-step construction of parallel lines using corresponding angles.
-image: /sims/parallel-lines-construction/parallel-lines-construction.png
-og:image: /sims/parallel-lines-construction/parallel-lines-construction.png
-twitter:image: /sims/parallel-lines-construction/parallel-lines-construction.png
+image: sims/parallel-lines-construction/parallel-lines-construction.png
+og:image: sims/parallel-lines-construction/parallel-lines-construction.png
+twitter:image: sims/parallel-lines-construction/parallel-lines-construction.png
 social:
    cards: false
 quality_score: 85

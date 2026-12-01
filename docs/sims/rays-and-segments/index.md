@@ -1,9 +1,9 @@
 ---
 title: Rays and Segments
 description: A side-by-side comparison diagram showing the differences between rays and line segments in geometry.
-image: /sims/rays-and-segments/rays-and-segments.png
-og:image: /sims/rays-and-segments/rays-and-segments.png
-twitter:image: /sims/rays-and-segments/rays-and-segments.png
+image: sims/rays-and-segments/rays-and-segments.png
+og:image: sims/rays-and-segments/rays-and-segments.png
+twitter:image: sims/rays-and-segments/rays-and-segments.png
 social:
    cards: false
 quality_score: 85

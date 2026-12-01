@@ -1,9 +1,9 @@
 ---
 title: Copy Segment Steps
 description: Reference diagram showing all five steps of copying a segment construction.
-image: /sims/copy-segment-steps/copy-segment-steps.png
-og:image: /sims/copy-segment-steps/copy-segment-steps.png
-twitter:image: /sims/copy-segment-steps/copy-segment-steps.png
+image: sims/copy-segment-steps/copy-segment-steps.png
+og:image: sims/copy-segment-steps/copy-segment-steps.png
+twitter:image: sims/copy-segment-steps/copy-segment-steps.png
 social:
    cards: false
 quality_score: 85

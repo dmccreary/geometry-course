@@ -2,9 +2,9 @@
 title: Reasoning Detective
 description: An interactive game where students practice inductive reasoning, deductive reasoning, and finding counterexamples to develop mathematical thinking skills.
 quality_score: 90
-image: /sims/reasoning-detective/reasoning-detective.png
-og:image: /sims/reasoning-detective/reasoning-detective.png
-twitter:image: /sims/reasoning-detective/reasoning-detective.png
+image: sims/reasoning-detective/reasoning-detective.png
+og:image: sims/reasoning-detective/reasoning-detective.png
+twitter:image: sims/reasoning-detective/reasoning-detective.png
 social:
    cards: false
 ---

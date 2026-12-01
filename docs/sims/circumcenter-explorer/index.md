@@ -1,9 +1,9 @@
 ---
 title: Circumcenter Explorer
 description: Interactive visualization of the circumcenter, perpendicular bisectors, and circumcircle in triangles.
-image: /sims/circumcenter-explorer/circumcenter-explorer.png
-og:image: /sims/circumcenter-explorer/circumcenter-explorer.png
-twitter:image: /sims/circumcenter-explorer/circumcenter-explorer.png
+image: sims/circumcenter-explorer/circumcenter-explorer.png
+og:image: sims/circumcenter-explorer/circumcenter-explorer.png
+twitter:image: sims/circumcenter-explorer/circumcenter-explorer.png
 social:
    cards: false
 ---

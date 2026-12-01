@@ -1,9 +1,9 @@
 ---
 title: Three-Dimensional Solids Gallery
 description: Interactive p5.js MicroSim for three-dimensional solids gallery.
-image: /sims/three-dimensional-solids-gallery/three-dimensional-solids-gallery.png
-og:image: /sims/three-dimensional-solids-gallery/three-dimensional-solids-gallery.png
-twitter:image: /sims/three-dimensional-solids-gallery/three-dimensional-solids-gallery.png
+image: sims/three-dimensional-solids-gallery/three-dimensional-solids-gallery.png
+og:image: sims/three-dimensional-solids-gallery/three-dimensional-solids-gallery.png
+twitter:image: sims/three-dimensional-solids-gallery/three-dimensional-solids-gallery.png
 social:
    cards: false
 quality_score: 0

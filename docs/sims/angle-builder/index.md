@@ -1,9 +1,9 @@
 ---
 title: Angle Builder
 description: An interactive tool for creating and measuring angles, showing angle classification and relationships.
-image: /sims/angle-builder/angle-builder.png
-og:image: /sims/angle-builder/angle-builder.png
-twitter:image: /sims/angle-builder/angle-builder.png
+image: sims/angle-builder/angle-builder.png
+og:image: sims/angle-builder/angle-builder.png
+twitter:image: sims/angle-builder/angle-builder.png
 social:
    cards: false
 quality_score: 85

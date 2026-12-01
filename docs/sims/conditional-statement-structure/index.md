@@ -1,9 +1,9 @@
 ---
 title: Conditional Statement Structure
 description: A visual diagram showing the components of conditional statements - hypothesis and conclusion.
-image: /sims/conditional-statement-structure/conditional-statement-structure.png
-og:image: /sims/conditional-statement-structure/conditional-statement-structure.png
-twitter:image: /sims/conditional-statement-structure/conditional-statement-structure.png
+image: sims/conditional-statement-structure/conditional-statement-structure.png
+og:image: sims/conditional-statement-structure/conditional-statement-structure.png
+twitter:image: sims/conditional-statement-structure/conditional-statement-structure.png
 social:
    cards: false
 quality_score: 85

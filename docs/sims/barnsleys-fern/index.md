@@ -1,9 +1,9 @@
 ---
 title: Barnsley's Fern
 description: An interactive MicroSim demonstrating Barnsley's fern fractal with adjustable parameters for iterations, scale, leaf angle, and curl.
-image: /sims/barnsleys-fern/barnsleys-fern.png
-og:image: /sims/barnsleys-fern/barnsleys-fern.png
-twitter:image: /sims/barnsleys-fern/barnsleys-fern.png
+image: sims/barnsleys-fern/barnsleys-fern.png
+og:image: sims/barnsleys-fern/barnsleys-fern.png
+twitter:image: sims/barnsleys-fern/barnsleys-fern.png
 social:
    cards: false
 ---

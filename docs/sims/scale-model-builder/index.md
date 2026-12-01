@@ -1,9 +1,9 @@
 ---
 title: Scale Model Builder
 description: Pick a real object and a scale, then see how the lengths, floor area, and volume of the scale model compare with the original.
-image: /sims/scale-model-builder/scale-model-builder.png
-og:image: /sims/scale-model-builder/scale-model-builder.png
-twitter:image: /sims/scale-model-builder/scale-model-builder.png
+image: sims/scale-model-builder/scale-model-builder.png
+og:image: sims/scale-model-builder/scale-model-builder.png
+twitter:image: sims/scale-model-builder/scale-model-builder.png
 social:
    cards: false
 quality_score: 0

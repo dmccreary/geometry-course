@@ -1,9 +1,9 @@
 ---
 title: Exterior Angle Theorem
 description: Interactive diagram showing how exterior angle equals sum of remote interior angles.
-image: /sims/exterior-angle-theorem/exterior-angle-theorem.png
-og:image: /sims/exterior-angle-theorem/exterior-angle-theorem.png
-twitter:image: /sims/exterior-angle-theorem/exterior-angle-theorem.png
+image: sims/exterior-angle-theorem/exterior-angle-theorem.png
+og:image: sims/exterior-angle-theorem/exterior-angle-theorem.png
+twitter:image: sims/exterior-angle-theorem/exterior-angle-theorem.png
 social:
    cards: false
 quality_score: 85

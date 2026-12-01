@@ -2,9 +2,9 @@
 title: Acute Angle Explorer
 description: An interactive MicroSim that helps students identify acute angles and understand the range of angle measures from 1 to 180 degrees with color-coded classification feedback.
 quality_score: 90
-image: /sims/acute-angle-explorer/acute-angle-explorer.png
-og:image: /sims/acute-angle-explorer/acute-angle-explorer.png
-twitter:image: /sims/acute-angle-explorer/acute-angle-explorer.png
+image: sims/acute-angle-explorer/acute-angle-explorer.png
+og:image: sims/acute-angle-explorer/acute-angle-explorer.png
+twitter:image: sims/acute-angle-explorer/acute-angle-explorer.png
 social:
    cards: false
 ---

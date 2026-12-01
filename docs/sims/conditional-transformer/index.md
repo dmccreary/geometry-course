@@ -1,9 +1,9 @@
 ---
 title: Conditional Statement Transformer
 description: Interactive tool to generate converse, inverse, and contrapositive from any conditional statement.
-image: /sims/conditional-transformer/conditional-transformer.png
-og:image: /sims/conditional-transformer/conditional-transformer.png
-twitter:image: /sims/conditional-transformer/conditional-transformer.png
+image: sims/conditional-transformer/conditional-transformer.png
+og:image: sims/conditional-transformer/conditional-transformer.png
+twitter:image: sims/conditional-transformer/conditional-transformer.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Special Segments in Triangles
 description: Interactive diagram showing medians, altitudes, perpendicular bisectors, and angle bisectors with their points of concurrency.
-image: /sims/special-segments/special-segments.png
-og:image: /sims/special-segments/special-segments.png
-twitter:image: /sims/special-segments/special-segments.png
+image: sims/special-segments/special-segments.png
+og:image: sims/special-segments/special-segments.png
+twitter:image: sims/special-segments/special-segments.png
 social:
    cards: false
 quality_score: 90

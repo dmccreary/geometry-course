@@ -1,9 +1,9 @@
 ---
 title: Translation Examples
 description: Interactive diagram showing horizontal, vertical, and diagonal translation examples with vectors.
-image: /sims/translation-examples/translation-examples.png
-og:image: /sims/translation-examples/translation-examples.png
-twitter:image: /sims/translation-examples/translation-examples.png
+image: sims/translation-examples/translation-examples.png
+og:image: sims/translation-examples/translation-examples.png
+twitter:image: sims/translation-examples/translation-examples.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Orthocenter Explorer
 description: Interactive visualization of the orthocenter and altitudes in triangles.
-image: /sims/orthocenter-explorer/orthocenter-explorer.png
-og:image: /sims/orthocenter-explorer/orthocenter-explorer.png
-twitter:image: /sims/orthocenter-explorer/orthocenter-explorer.png
+image: sims/orthocenter-explorer/orthocenter-explorer.png
+og:image: sims/orthocenter-explorer/orthocenter-explorer.png
+twitter:image: sims/orthocenter-explorer/orthocenter-explorer.png
 social:
    cards: false
 ---

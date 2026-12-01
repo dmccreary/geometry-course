@@ -1,9 +1,9 @@
 ---
 title: Coordinate Proof - Rectangle Diagonals
 description: Interactive coordinate proof showing that rectangle diagonals are congruent using the distance formula.
-image: /sims/coordinate-proof-diagonals/coordinate-proof-diagonals.png
-og:image: /sims/coordinate-proof-diagonals/coordinate-proof-diagonals.png
-twitter:image: /sims/coordinate-proof-diagonals/coordinate-proof-diagonals.png
+image: sims/coordinate-proof-diagonals/coordinate-proof-diagonals.png
+og:image: sims/coordinate-proof-diagonals/coordinate-proof-diagonals.png
+twitter:image: sims/coordinate-proof-diagonals/coordinate-proof-diagonals.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Postulate Visualization Gallery
 description: Gallery-style diagram illustrating five fundamental geometric postulates with labeled visual examples.
-image: /sims/postulate-visualization/postulate-visualization.png
-og:image: /sims/postulate-visualization/postulate-visualization.png
-twitter:image: /sims/postulate-visualization/postulate-visualization.png
+image: sims/postulate-visualization/postulate-visualization.png
+og:image: sims/postulate-visualization/postulate-visualization.png
+twitter:image: sims/postulate-visualization/postulate-visualization.png
 social:
    cards: false
 quality_score: 85

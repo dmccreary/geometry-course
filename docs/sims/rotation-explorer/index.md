@@ -1,9 +1,9 @@
 ---
 title: Rotation Explorer
 description: Interactive tool for exploring rotations with adjustable angle and draggable center of rotation.
-image: /sims/rotation-explorer/rotation-explorer.png
-og:image: /sims/rotation-explorer/rotation-explorer.png
-twitter:image: /sims/rotation-explorer/rotation-explorer.png
+image: sims/rotation-explorer/rotation-explorer.png
+og:image: sims/rotation-explorer/rotation-explorer.png
+twitter:image: sims/rotation-explorer/rotation-explorer.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Levy C Curve
 description: An interactive MicroSim demonstrating the Levy C curve fractal with adjustable recursion depth and size controls.
-image: /sims/levy-c-curve/levy-c-curve.png
-og:image: /sims/levy-c-curve/levy-c-curve.png
-twitter:image: /sims/levy-c-curve/levy-c-curve.png
+image: sims/levy-c-curve/levy-c-curve.png
+og:image: sims/levy-c-curve/levy-c-curve.png
+twitter:image: sims/levy-c-curve/levy-c-curve.png
 social:
    cards: false
 ---

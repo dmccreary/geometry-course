@@ -2,8 +2,10 @@
 title: Pythagorean Theorem
 description: An interactive MicroSim demonstrating the Pythagorean theorem (a² + b² = c²) with adjustable triangle sides and visual proof using squares.
 quality_score: 55
-image: /sims/pythagorean-theorem/pythagorean-theorem.png
-og:image: /sims/pythagorean-theorem/pythagorean-theorem.png
+image: sims/pythagorean-theorem/pythagorean-theorem.png
+og:image: sims/pythagorean-theorem/pythagorean-theorem.png
+social:
+   cards: false
 ---
 
 # Pythagorean Theorem MicroSim

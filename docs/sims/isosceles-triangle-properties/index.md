@@ -1,9 +1,9 @@
 ---
 title: Isosceles Triangle Properties
 description: Interactive diagram showing Base Angles Theorem for isosceles triangles.
-image: /sims/isosceles-triangle-properties/isosceles-triangle-properties.png
-og:image: /sims/isosceles-triangle-properties/isosceles-triangle-properties.png
-twitter:image: /sims/isosceles-triangle-properties/isosceles-triangle-properties.png
+image: sims/isosceles-triangle-properties/isosceles-triangle-properties.png
+og:image: sims/isosceles-triangle-properties/isosceles-triangle-properties.png
+twitter:image: sims/isosceles-triangle-properties/isosceles-triangle-properties.png
 social:
    cards: false
 quality_score: 85

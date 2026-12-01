@@ -1,9 +1,9 @@
 ---
 title: Triangle Sum Theorem Proof
 description: Step-by-step visual proof showing why triangle angles sum to 180° using parallel lines.
-image: /sims/triangle-sum-theorem/triangle-sum-theorem.png
-og:image: /sims/triangle-sum-theorem/triangle-sum-theorem.png
-twitter:image: /sims/triangle-sum-theorem/triangle-sum-theorem.png
+image: sims/triangle-sum-theorem/triangle-sum-theorem.png
+og:image: sims/triangle-sum-theorem/triangle-sum-theorem.png
+twitter:image: sims/triangle-sum-theorem/triangle-sum-theorem.png
 social:
    cards: false
 quality_score: 90

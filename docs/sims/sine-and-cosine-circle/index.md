@@ -2,8 +2,10 @@
 title: Sine and Cosine Circle
 description: An interactive MicroSim demonstrating how sine and cosine values relate to a point moving around the unit circle, with corresponding graph visualization.
 quality_score: 45
-image: /sims/sine-and-cosine-circle/sine-and-cosine-circle.png
-og:image: /sims/sine-and-cosine-circle/sine-and-cosine-circle.png
+image: sims/sine-and-cosine-circle/sine-and-cosine-circle.png
+og:image: sims/sine-and-cosine-circle/sine-and-cosine-circle.png
+social:
+   cards: false
 ---
 
 # Sine and Cosine Circle

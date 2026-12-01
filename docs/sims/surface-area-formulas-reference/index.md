@@ -1,9 +1,9 @@
 ---
 title: Surface Area Formulas Reference
 description: Interactive p5.js MicroSim for surface area formulas reference.
-image: /sims/surface-area-formulas-reference/surface-area-formulas-reference.png
-og:image: /sims/surface-area-formulas-reference/surface-area-formulas-reference.png
-twitter:image: /sims/surface-area-formulas-reference/surface-area-formulas-reference.png
+image: sims/surface-area-formulas-reference/surface-area-formulas-reference.png
+og:image: sims/surface-area-formulas-reference/surface-area-formulas-reference.png
+twitter:image: sims/surface-area-formulas-reference/surface-area-formulas-reference.png
 social:
    cards: false
 quality_score: 0

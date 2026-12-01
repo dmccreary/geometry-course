@@ -1,9 +1,9 @@
 ---
 title: Reflection Explorer
 description: Interactive tool for exploring reflections with selectable mirror lines including custom positions.
-image: /sims/reflection-explorer/reflection-explorer.png
-og:image: /sims/reflection-explorer/reflection-explorer.png
-twitter:image: /sims/reflection-explorer/reflection-explorer.png
+image: sims/reflection-explorer/reflection-explorer.png
+og:image: sims/reflection-explorer/reflection-explorer.png
+twitter:image: sims/reflection-explorer/reflection-explorer.png
 social:
    cards: false
 quality_score: 85

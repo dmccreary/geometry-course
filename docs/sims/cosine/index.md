@@ -2,8 +2,10 @@
 title: Cosine as a Ratio
 description: An interactive MicroSim demonstrating how the cosine function can be visualized as the ratio of the adjacent side to the hypotenuse in a right triangle.
 quality_score: 50
-image: /sims/cosine/cosine.png
-og:image: /sims/cosine/cosine.png
+image: sims/cosine/cosine.png
+og:image: sims/cosine/cosine.png
+social:
+   cards: false
 ---
 
 # Cosine as the Ratio of Two Sides of a Triangle

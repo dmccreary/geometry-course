@@ -1,9 +1,9 @@
 ---
 title: Parallel Lines in the Coordinate Plane
 description: Diagram showing three parallel lines with equal slopes and a table comparing their equations.
-image: /sims/parallel-lines-coordinate/parallel-lines-coordinate.png
-og:image: /sims/parallel-lines-coordinate/parallel-lines-coordinate.png
-twitter:image: /sims/parallel-lines-coordinate/parallel-lines-coordinate.png
+image: sims/parallel-lines-coordinate/parallel-lines-coordinate.png
+og:image: sims/parallel-lines-coordinate/parallel-lines-coordinate.png
+twitter:image: sims/parallel-lines-coordinate/parallel-lines-coordinate.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: The Anatomy of a Proof
 description: Interactive flowchart diagram showing the essential components of every geometric proof - Given, Logical Steps, and Prove.
-image: /sims/anatomy-of-proof/anatomy-of-proof.png
-og:image: /sims/anatomy-of-proof/anatomy-of-proof.png
-twitter:image: /sims/anatomy-of-proof/anatomy-of-proof.png
+image: sims/anatomy-of-proof/anatomy-of-proof.png
+og:image: sims/anatomy-of-proof/anatomy-of-proof.png
+twitter:image: sims/anatomy-of-proof/anatomy-of-proof.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Coordinate Proof Setup for Rectangle Diagonals
 description: Diagram showing how to strategically place a rectangle on the coordinate plane to prove its diagonals are congruent.
-image: /sims/coordinate-proof-setup/coordinate-proof-setup.png
-og:image: /sims/coordinate-proof-setup/coordinate-proof-setup.png
-twitter:image: /sims/coordinate-proof-setup/coordinate-proof-setup.png
+image: sims/coordinate-proof-setup/coordinate-proof-setup.png
+og:image: sims/coordinate-proof-setup/coordinate-proof-setup.png
+twitter:image: sims/coordinate-proof-setup/coordinate-proof-setup.png
 social:
    cards: false
 quality_score: 80

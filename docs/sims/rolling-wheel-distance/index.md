@@ -1,9 +1,9 @@
 ---
 title: Rolling Wheel Arc Length Application
 description: Interactive p5.js MicroSim for rolling wheel arc length application.
-image: /sims/rolling-wheel-distance/rolling-wheel-distance.png
-og:image: /sims/rolling-wheel-distance/rolling-wheel-distance.png
-twitter:image: /sims/rolling-wheel-distance/rolling-wheel-distance.png
+image: sims/rolling-wheel-distance/rolling-wheel-distance.png
+og:image: sims/rolling-wheel-distance/rolling-wheel-distance.png
+twitter:image: sims/rolling-wheel-distance/rolling-wheel-distance.png
 social:
    cards: false
 quality_score: 0

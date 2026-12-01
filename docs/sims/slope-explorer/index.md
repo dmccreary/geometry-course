@@ -1,9 +1,9 @@
 ---
 title: Slope Explorer and Calculator
 description: Interactive slope visualization with draggable points and real-time slope calculation.
-image: /sims/slope-explorer/slope-explorer.png
-og:image: /sims/slope-explorer/slope-explorer.png
-twitter:image: /sims/slope-explorer/slope-explorer.png
+image: sims/slope-explorer/slope-explorer.png
+og:image: sims/slope-explorer/slope-explorer.png
+twitter:image: sims/slope-explorer/slope-explorer.png
 social:
    cards: false
 quality_score: 85

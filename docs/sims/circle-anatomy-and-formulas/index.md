@@ -1,9 +1,9 @@
 ---
 title: Circle Anatomy and Formulas
 description: Interactive p5.js MicroSim for circle anatomy and formulas.
-image: /sims/circle-anatomy-and-formulas/circle-anatomy-and-formulas.png
-og:image: /sims/circle-anatomy-and-formulas/circle-anatomy-and-formulas.png
-twitter:image: /sims/circle-anatomy-and-formulas/circle-anatomy-and-formulas.png
+image: sims/circle-anatomy-and-formulas/circle-anatomy-and-formulas.png
+og:image: sims/circle-anatomy-and-formulas/circle-anatomy-and-formulas.png
+twitter:image: sims/circle-anatomy-and-formulas/circle-anatomy-and-formulas.png
 social:
    cards: false
 quality_score: 0

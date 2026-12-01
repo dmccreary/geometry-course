@@ -1,9 +1,9 @@
 ---
 title: Parallel Postulate History
 description: Interactive infographic showing the history and significance of the Parallel Postulate.
-image: /sims/parallel-postulate-history/parallel-postulate-history.png
-og:image: /sims/parallel-postulate-history/parallel-postulate-history.png
-twitter:image: /sims/parallel-postulate-history/parallel-postulate-history.png
+image: sims/parallel-postulate-history/parallel-postulate-history.png
+og:image: sims/parallel-postulate-history/parallel-postulate-history.png
+twitter:image: sims/parallel-postulate-history/parallel-postulate-history.png
 social:
    cards: false
 quality_score: 85

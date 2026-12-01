@@ -1,9 +1,9 @@
 ---
 title: Rigid Motion Summary
 description: Interactive comparison of the three rigid motions (translation, rotation, reflection) showing what each preserves.
-image: /sims/rigid-motion-summary/rigid-motion-summary.png
-og:image: /sims/rigid-motion-summary/rigid-motion-summary.png
-twitter:image: /sims/rigid-motion-summary/rigid-motion-summary.png
+image: sims/rigid-motion-summary/rigid-motion-summary.png
+og:image: sims/rigid-motion-summary/rigid-motion-summary.png
+twitter:image: sims/rigid-motion-summary/rigid-motion-summary.png
 social:
    cards: false
 quality_score: 85

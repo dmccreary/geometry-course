@@ -1,9 +1,9 @@
 ---
 title: Chapter 1 Concept Map
 description: An interactive concept map showing all key concepts from Chapter 1 - Foundations of Geometry and their relationships.
-image: /sims/chapter-01-concept-map/chapter-01-concept-map.png
-og:image: /sims/chapter-01-concept-map/chapter-01-concept-map.png
-twitter:image: /sims/chapter-01-concept-map/chapter-01-concept-map.png
+image: sims/chapter-01-concept-map/chapter-01-concept-map.png
+og:image: sims/chapter-01-concept-map/chapter-01-concept-map.png
+twitter:image: sims/chapter-01-concept-map/chapter-01-concept-map.png
 social:
    cards: false
 quality_score: 85

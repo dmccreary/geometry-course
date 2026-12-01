@@ -1,9 +1,9 @@
 ---
 title: Comparing Perimeter and Circumference
 description: Interactive p5.js MicroSim for comparing perimeter and circumference.
-image: /sims/comparing-perimeter-and-circumference/comparing-perimeter-and-circumference.png
-og:image: /sims/comparing-perimeter-and-circumference/comparing-perimeter-and-circumference.png
-twitter:image: /sims/comparing-perimeter-and-circumference/comparing-perimeter-and-circumference.png
+image: sims/comparing-perimeter-and-circumference/comparing-perimeter-and-circumference.png
+og:image: sims/comparing-perimeter-and-circumference/comparing-perimeter-and-circumference.png
+twitter:image: sims/comparing-perimeter-and-circumference/comparing-perimeter-and-circumference.png
 social:
    cards: false
 quality_score: 0

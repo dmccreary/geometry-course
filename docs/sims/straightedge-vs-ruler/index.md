@@ -1,9 +1,9 @@
 ---
 title: Straightedge vs Ruler
 description: Visual comparison showing why constructions use straightedges instead of rulers.
-image: /sims/straightedge-vs-ruler/straightedge-vs-ruler.png
-og:image: /sims/straightedge-vs-ruler/straightedge-vs-ruler.png
-twitter:image: /sims/straightedge-vs-ruler/straightedge-vs-ruler.png
+image: sims/straightedge-vs-ruler/straightedge-vs-ruler.png
+og:image: sims/straightedge-vs-ruler/straightedge-vs-ruler.png
+twitter:image: sims/straightedge-vs-ruler/straightedge-vs-ruler.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: Perpendicular Construction Selector
 description: Interactive tool showing both perpendicular construction methods based on point location.
-image: /sims/perpendicular-construction-selector/perpendicular-construction-selector.png
-og:image: /sims/perpendicular-construction-selector/perpendicular-construction-selector.png
-twitter:image: /sims/perpendicular-construction-selector/perpendicular-construction-selector.png
+image: sims/perpendicular-construction-selector/perpendicular-construction-selector.png
+og:image: sims/perpendicular-construction-selector/perpendicular-construction-selector.png
+twitter:image: sims/perpendicular-construction-selector/perpendicular-construction-selector.png
 social:
    cards: false
 quality_score: 85

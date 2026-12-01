@@ -1,9 +1,9 @@
 ---
 title: Compass Parts and Circle Construction
 description: Interactive diagram showing the parts of a compass and how to draw perfect circles.
-image: /sims/compass-parts/compass-parts.png
-og:image: /sims/compass-parts/compass-parts.png
-twitter:image: /sims/compass-parts/compass-parts.png
+image: sims/compass-parts/compass-parts.png
+og:image: sims/compass-parts/compass-parts.png
+twitter:image: sims/compass-parts/compass-parts.png
 social:
    cards: false
 quality_score: 85

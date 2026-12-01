@@ -1,9 +1,9 @@
 ---
 title: Regular Polygon Area Explorer
 description: Change the number of sides and the size of a regular polygon to see how its apothem, perimeter, and area are related by A = ½aP, and how the polygon approaches a circle.
-image: /sims/regular-polygon-area-explorer/regular-polygon-area-explorer.png
-og:image: /sims/regular-polygon-area-explorer/regular-polygon-area-explorer.png
-twitter:image: /sims/regular-polygon-area-explorer/regular-polygon-area-explorer.png
+image: sims/regular-polygon-area-explorer/regular-polygon-area-explorer.png
+og:image: sims/regular-polygon-area-explorer/regular-polygon-area-explorer.png
+twitter:image: sims/regular-polygon-area-explorer/regular-polygon-area-explorer.png
 social:
    cards: false
 quality_score: 0

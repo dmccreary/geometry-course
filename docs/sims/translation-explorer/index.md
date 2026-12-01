@@ -1,9 +1,9 @@
 ---
 title: Translation Explorer
 description: Interactive tool for exploring translations with adjustable horizontal and vertical components.
-image: /sims/translation-explorer/translation-explorer.png
-og:image: /sims/translation-explorer/translation-explorer.png
-twitter:image: /sims/translation-explorer/translation-explorer.png
+image: sims/translation-explorer/translation-explorer.png
+og:image: sims/translation-explorer/translation-explorer.png
+twitter:image: sims/translation-explorer/translation-explorer.png
 social:
    cards: false
 quality_score: 85

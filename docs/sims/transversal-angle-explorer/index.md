@@ -1,9 +1,9 @@
 ---
 title: Transversal Angle Explorer
 description: Interactive exploration of the four angle relationships formed when a transversal crosses two parallel lines.
-image: /sims/transversal-angle-explorer/transversal-angle-explorer.png
-og:image: /sims/transversal-angle-explorer/transversal-angle-explorer.png
-twitter:image: /sims/transversal-angle-explorer/transversal-angle-explorer.png
+image: sims/transversal-angle-explorer/transversal-angle-explorer.png
+og:image: sims/transversal-angle-explorer/transversal-angle-explorer.png
+twitter:image: sims/transversal-angle-explorer/transversal-angle-explorer.png
 social:
    cards: false
 quality_score: 90

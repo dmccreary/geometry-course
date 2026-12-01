@@ -2,8 +2,10 @@
 title: Triangle Congruence
 description: An interactive MicroSim demonstrating triangle congruence postulates including SSS (Side-Side-Side) and SAS (Side-Angle-Side).
 quality_score: 40
-image: /sims/triangle-congruence/triangle-congruence.png
-og:image: /sims/triangle-congruence/triangle-congruence.png
+image: sims/triangle-congruence/triangle-congruence.png
+og:image: sims/triangle-congruence/triangle-congruence.png
+social:
+   cards: false
 ---
 
 # Triangle Congruence

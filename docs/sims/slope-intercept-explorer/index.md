@@ -1,9 +1,9 @@
 ---
 title: Slope-Intercept Form Explorer
 description: Interactive y = mx + b grapher with sliders to adjust slope and y-intercept.
-image: /sims/slope-intercept-explorer/slope-intercept-explorer.png
-og:image: /sims/slope-intercept-explorer/slope-intercept-explorer.png
-twitter:image: /sims/slope-intercept-explorer/slope-intercept-explorer.png
+image: sims/slope-intercept-explorer/slope-intercept-explorer.png
+og:image: sims/slope-intercept-explorer/slope-intercept-explorer.png
+twitter:image: sims/slope-intercept-explorer/slope-intercept-explorer.png
 social:
    cards: false
 quality_score: 85

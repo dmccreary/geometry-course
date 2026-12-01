@@ -1,9 +1,9 @@
 ---
 title: Bisect Angle Steps
 description: Reference diagram showing the step-by-step construction of an angle bisector.
-image: /sims/bisect-angle-steps/bisect-angle-steps.png
-og:image: /sims/bisect-angle-steps/bisect-angle-steps.png
-twitter:image: /sims/bisect-angle-steps/bisect-angle-steps.png
+image: sims/bisect-angle-steps/bisect-angle-steps.png
+og:image: sims/bisect-angle-steps/bisect-angle-steps.png
+twitter:image: sims/bisect-angle-steps/bisect-angle-steps.png
 social:
    cards: false
 quality_score: 85

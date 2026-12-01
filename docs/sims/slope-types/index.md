@@ -1,9 +1,9 @@
 ---
 title: Four Types of Slope
 description: Four-panel diagram showing positive, negative, zero, and undefined slope types with visual examples.
-image: /sims/slope-types/slope-types.png
-og:image: /sims/slope-types/slope-types.png
-twitter:image: /sims/slope-types/slope-types.png
+image: sims/slope-types/slope-types.png
+og:image: sims/slope-types/slope-types.png
+twitter:image: sims/slope-types/slope-types.png
 social:
    cards: false
 quality_score: 85

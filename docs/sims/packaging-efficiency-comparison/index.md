@@ -1,9 +1,9 @@
 ---
 title: Packaging Efficiency Comparison
 description: Interactive p5.js MicroSim for packaging efficiency comparison.
-image: /sims/packaging-efficiency-comparison/packaging-efficiency-comparison.png
-og:image: /sims/packaging-efficiency-comparison/packaging-efficiency-comparison.png
-twitter:image: /sims/packaging-efficiency-comparison/packaging-efficiency-comparison.png
+image: sims/packaging-efficiency-comparison/packaging-efficiency-comparison.png
+og:image: sims/packaging-efficiency-comparison/packaging-efficiency-comparison.png
+twitter:image: sims/packaging-efficiency-comparison/packaging-efficiency-comparison.png
 social:
    cards: false
 quality_score: 0

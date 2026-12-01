@@ -2,8 +2,10 @@
 title: Complementary and Supplementary Angles
 description: An interactive MicroSim demonstrating complementary angles (sum to 90°) and supplementary angles (sum to 180°) with visual arcs and real-time calculations.
 quality_score: 55
-image: /sims/comp-and-sup-angles/comp-and-sup-angles.png
-og:image: /sims/comp-and-sup-angles/comp-and-sup-angles.png
+image: sims/comp-and-sup-angles/comp-and-sup-angles.png
+og:image: sims/comp-and-sup-angles/comp-and-sup-angles.png
+social:
+   cards: false
 ---
 
 # Complementary and Supplementary Angles

@@ -1,9 +1,9 @@
 ---
 title: Four Related Conditional Statements
 description: Interactive diagram showing the Original, Converse, Inverse, and Contrapositive forms of conditional statements.
-image: /sims/four-conditionals/four-conditionals.png
-og:image: /sims/four-conditionals/four-conditionals.png
-twitter:image: /sims/four-conditionals/four-conditionals.png
+image: sims/four-conditionals/four-conditionals.png
+og:image: sims/four-conditionals/four-conditionals.png
+twitter:image: sims/four-conditionals/four-conditionals.png
 social:
    cards: false
 quality_score: 85

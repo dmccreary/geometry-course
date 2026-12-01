@@ -1,9 +1,9 @@
 ---
 title: The Three Impossible Constructions
 description: Interactive infographic about the three classical problems that cannot be solved with compass and straightedge.
-image: /sims/impossible-constructions/impossible-constructions.png
-og:image: /sims/impossible-constructions/impossible-constructions.png
-twitter:image: /sims/impossible-constructions/impossible-constructions.png
+image: sims/impossible-constructions/impossible-constructions.png
+og:image: sims/impossible-constructions/impossible-constructions.png
+twitter:image: sims/impossible-constructions/impossible-constructions.png
 social:
    cards: false
 quality_score: 85

@@ -1,9 +1,9 @@
 ---
 title: AI Assisted Geometry
 description: Introduction to Geometry for junior high or high school students with extensive interactive MicroSims.
-image: /img/cover-social-media.png
-og:image: /img/cover-social-media.png
-twitter:image: /img/cover-social-media.png
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
 social:
    cards: false
 hide:

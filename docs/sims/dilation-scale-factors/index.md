@@ -1,9 +1,9 @@
 ---
 title: Dilations with Different Scale Factors
 description: Interactive diagram showing enlargements and reductions through dilations with various scale factors.
-image: /sims/dilation-scale-factors/dilation-scale-factors.png
-og:image: /sims/dilation-scale-factors/dilation-scale-factors.png
-twitter:image: /sims/dilation-scale-factors/dilation-scale-factors.png
+image: sims/dilation-scale-factors/dilation-scale-factors.png
+og:image: sims/dilation-scale-factors/dilation-scale-factors.png
+twitter:image: sims/dilation-scale-factors/dilation-scale-factors.png
 social:
    cards: false
 quality_score: 85

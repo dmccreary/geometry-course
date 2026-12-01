@@ -1,9 +1,9 @@
 ---
 title: Circle Area and Circumference Calculator
 description: Adjust the radius of a circle and watch the circumference and area formulas update with the values substituted, then compare what happens to each measurement when the radius doubles.
-image: /sims/circle-area-and-circumference-calculator/circle-area-and-circumference-calculator.png
-og:image: /sims/circle-area-and-circumference-calculator/circle-area-and-circumference-calculator.png
-twitter:image: /sims/circle-area-and-circumference-calculator/circle-area-and-circumference-calculator.png
+image: sims/circle-area-and-circumference-calculator/circle-area-and-circumference-calculator.png
+og:image: sims/circle-area-and-circumference-calculator/circle-area-and-circumference-calculator.png
+twitter:image: sims/circle-area-and-circumference-calculator/circle-area-and-circumference-calculator.png
 social:
    cards: false
 quality_score: 0

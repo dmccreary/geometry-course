@@ -2,8 +2,10 @@
 title: Chords
 description: An interactive MicroSim demonstrating chords in circles - line segments with both endpoints on the circle's circumference.
 quality_score: 35
-image: /sims/cords/cords.png
-og:image: /sims/cords/cords.png
+image: sims/cords/cords.png
+og:image: sims/cords/cords.png
+social:
+   cards: false
 ---
 
 # Chords

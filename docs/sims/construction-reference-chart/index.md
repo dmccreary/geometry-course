@@ -1,9 +1,9 @@
 ---
 title: Construction Techniques Reference Chart
 description: Summary reference chart of all eight compass and straightedge construction techniques.
-image: /sims/construction-reference-chart/construction-reference-chart.png
-og:image: /sims/construction-reference-chart/construction-reference-chart.png
-twitter:image: /sims/construction-reference-chart/construction-reference-chart.png
+image: sims/construction-reference-chart/construction-reference-chart.png
+og:image: sims/construction-reference-chart/construction-reference-chart.png
+twitter:image: sims/construction-reference-chart/construction-reference-chart.png
 social:
    cards: false
 quality_score: 85

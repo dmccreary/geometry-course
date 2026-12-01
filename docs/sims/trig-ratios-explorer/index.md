@@ -1,9 +1,9 @@
 ---
 title: Trigonometric Ratios Explorer
 description: Interactive visualization of sine, cosine, and tangent ratios in a right triangle.
-image: /sims/trig-ratios-explorer/trig-ratios-explorer.png
-og:image: /sims/trig-ratios-explorer/trig-ratios-explorer.png
-twitter:image: /sims/trig-ratios-explorer/trig-ratios-explorer.png
+image: sims/trig-ratios-explorer/trig-ratios-explorer.png
+og:image: sims/trig-ratios-explorer/trig-ratios-explorer.png
+twitter:image: sims/trig-ratios-explorer/trig-ratios-explorer.png
 social:
    cards: false
 ---

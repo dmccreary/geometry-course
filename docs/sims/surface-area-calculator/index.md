@@ -1,9 +1,9 @@
 ---
 title: Surface Area Calculator
 description: Choose a prism, cube, cylinder, pyramid, cone, or sphere, set its dimensions, and follow the surface area calculation step by step.
-image: /sims/surface-area-calculator/surface-area-calculator.png
-og:image: /sims/surface-area-calculator/surface-area-calculator.png
-twitter:image: /sims/surface-area-calculator/surface-area-calculator.png
+image: sims/surface-area-calculator/surface-area-calculator.png
+og:image: sims/surface-area-calculator/surface-area-calculator.png
+twitter:image: sims/surface-area-calculator/surface-area-calculator.png
 social:
    cards: false
 quality_score: 0

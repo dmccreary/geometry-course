@@ -1,9 +1,9 @@
 ---
 title: Angle Bisector Construction
 description: Step-by-step interactive tutorial for constructing an angle bisector with compass and straightedge.
-image: /sims/angle-bisector-construction/angle-bisector-construction.png
-og:image: /sims/angle-bisector-construction/angle-bisector-construction.png
-twitter:image: /sims/angle-bisector-construction/angle-bisector-construction.png
+image: sims/angle-bisector-construction/angle-bisector-construction.png
+og:image: sims/angle-bisector-construction/angle-bisector-construction.png
+twitter:image: sims/angle-bisector-construction/angle-bisector-construction.png
 social:
    cards: false
 quality_score: 85
