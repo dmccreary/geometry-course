@@ -6,6 +6,7 @@
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Built with MkDocs](https://img.shields.io/badge/Built_with-MkDocs-blue.svg)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material_for-MkDocs-blue.svg)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![Deployed with GitHub Pages](https://img.shields.io/badge/Deployed_with-GitHub_Pages-green.svg)](https://pages.github.com/)
 
 **[Visit Website](https://dmccreary.github.io/geometry-course/)** | **[View Documentation](https://dmccreary.github.io/geometry-course/)** | **[Explore MicroSims](https://dmccreary.github.io/geometry-course/sims/)**
@@ -71,6 +72,7 @@ An AI-assisted geometry course designed for high school students (grades 9-12) f
 git clone https://github.com/dmccreary/geometry-course.git
 cd geometry-course
 pip install mkdocs mkdocs-material && mkdocs serve
+# or: pip install zensical && zensical serve
 ```
 
 Then open [http://localhost:8000](http://localhost:8000) in your browser.
@@ -106,7 +108,8 @@ No installation required! Simply:
 
    Using pip:
    ```bash
-   pip install mkdocs mkdocs-material
+   pip install mkdocs mkdocs-material   # the established builder
+   pip install zensical                 # the new one
    ```
 
    Or using conda:
@@ -114,11 +117,13 @@ No installation required! Simply:
    conda create -n mkdocs python=3
    conda activate mkdocs
    pip install mkdocs "mkdocs-material[imaging]"
+   pip install zensical
    ```
 
 3. **Run the development server**
    ```bash
    mkdocs serve
+   # or: zensical serve
    ```
 
    The site will be available at [http://localhost:8000](http://localhost:8000)
@@ -128,10 +133,13 @@ No installation required! Simply:
 ```bash
 # Build the static site (outputs to ./site directory)
 mkdocs build
-
-# Deploy to GitHub Pages (requires write access)
-mkdocs gh-deploy
+# or: zensical build -s
 ```
+
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step; `mkdocs gh-deploy` is no
+longer used.
 
 #### Development Workflow
 
@@ -145,6 +153,7 @@ See [CLAUDE.md](CLAUDE.md) for detailed architecture information and workflows f
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Modern theme
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** - Interactive graphics and simulations
 - **[GitHub Pages](https://pages.github.com/)** - Hosting and deployment
 - **[MathJax](https://www.mathjax.org/)** - Mathematical notation rendering
@@ -255,6 +264,7 @@ A: Absolutely! We welcome content improvements, educational feedback, and docume
 
 - **[NYU Interactive Telecommunications Program (ITP)](https://tisch.nyu.edu/itp)** and the p5.js community for creating and maintaining the p5.js library that powers our interactive MicroSims
 - **[MkDocs](https://www.mkdocs.org/)** and **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** teams for excellent documentation tools
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **Open-source contributors** and educators who help improve this resource
 - **[Creative Commons](https://creativecommons.org/)** for promoting open educational resources
 - **AI tools** (ChatGPT, Claude) used in developing course content and simulations
